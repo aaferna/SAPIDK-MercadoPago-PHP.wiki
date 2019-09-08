@@ -34,4 +34,4 @@ Todos los casos, actualmente, responden un ___JSON___ pero ya están listos para
 | __$hlink__ |array|`post($link, $_REQUEST['array'], $token)`||Crea link de solicitud de Pago con Checkout de MP|
 | __$suscriptionscreate__ |array|`post($suscriptionscreate, $_REQUEST['array'], $token)`||Crea una nueva suscripcion |
 
-Ya tienes al base, para empezar.
+Ya tienes la base, para empezar.
