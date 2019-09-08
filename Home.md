@@ -2,6 +2,16 @@ Te comento que estoy armando de a poco la informacion de ese SDK. Porfavor, tenm
 
 ### Tal vez te interese ver [¿Como Empiezo?](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/%C2%BFComo-Empiezo%3F)
 
+## Indice
++ [¿Como Empiezo?](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/%C2%BFComo-Empiezo%3F)
++ [¿Como lo hago funcionar?](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/%C2%BFComo-lo-hago-funcionar%3F)
++ Medios de Pago
+  - [Hyper Link](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Hyper-Link)
+  - [Point](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Point)
+  - [QR](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/QR)
+  - [Suscripciones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Suscripciones)
++ [Instant Pay Notification](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/IPN)
+  
 ## Aclaraciones
 
 1. En los Ejemplos [Creando un nuevo Link](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Hyper-Link#crear-uno-nuevo-link) y [Activando un QR](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/QR#activando-un-qr), el array items puede tener mas de un elemento, solo quedaría buclearlo de alguna forma según cada proyecto. Además, si se agrega un valor en quantity mayor a 1, MercadoPago multiplicara el valor de unit_price por quantity.
