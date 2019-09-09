@@ -20,7 +20,6 @@ _Una pista:_ El `user_id` son los ultimos numeros del Token
 
 Si no utiliza `credentials.php` agregue luego del `include` los tags que requiera para autentificar o utilizar las Funciones. 
 
-### Release directa
 ```
 <?php
 include('./library/core.php');
