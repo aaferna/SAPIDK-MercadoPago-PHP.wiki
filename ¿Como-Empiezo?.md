@@ -25,8 +25,8 @@ Si no utiliza `credentials.php` agregue luego del `include` los tags que requier
 <?php
 
 	include('./library/core.php');
-	 $token = "";	
- $user_id = "";
+	$token = "";	
+ 	$user_id = "";
 ?>
 ```
 
