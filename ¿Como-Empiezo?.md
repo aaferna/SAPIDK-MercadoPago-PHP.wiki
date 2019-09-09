@@ -18,4 +18,16 @@ En _credentials.php_ se cargará el Access Token y el user_id para la utilizaci�
 
 _Una pista:_ El `user_id` son los ultimos numeros del Token
 
+Si no utiliza `credentials.php` agregue luego del `include` los tags que requiera para autentificar o utilizar las Funciones. 
+
+### Release directa
+```
+<?php
+
+	include('./library/core.php');
+	 $token = "";	
+ $user_id = "";
+?>
+```
+
 Continua con [¿Como lo hago funcionar?](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/%C2%BFComo-lo-hago-funcionar%3F)
