@@ -16,6 +16,32 @@ Te comento que estoy armando de a poco la informacion de ese SDK. Porfavor, tenm
 
 Puedes descargar este paquete mediante Composer con esta linea
 `composer require gusgeek/sapidk-mercadopago:dev-master` o simplemente descargarlo de las [Releases](https://github.com/gusgeek/SAPIDK-MercadoPago/releases/latest)
+
+Si bien, el método de integración es distinto, el código es el mismo.  
+
+En ambos casos, recomiendo que si no utiliza `credentials.php` agregue luego del `include` los tags que requiera para autentificar o utilizar las Funciones. 
+
+Release directa
+```
+<?php
+
+	include('./library/core.php');
+	// $token = "";	
+	// $user_id = "";
+?>
+
+Composer:
+
+```
+<?php
+
+	include('./vendor/autoload.php');
+	// $token = "";	
+	// $user_id = "";		
+?>
+```
+
+
 ## Aclaraciones
 
 1. En los Ejemplos [Creando un nuevo Link](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Hyper-Link#crear-uno-nuevo-link) y [Activando un QR](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/QR#activando-un-qr), el array items puede tener mas de un elemento, solo quedaría buclearlo de alguna forma según cada proyecto. Además, si se agrega un valor en quantity mayor a 1, MercadoPago multiplicara el valor de unit_price por quantity.
