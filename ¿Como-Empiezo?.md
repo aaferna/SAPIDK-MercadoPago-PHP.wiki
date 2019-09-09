@@ -23,8 +23,7 @@ Si no utiliza `credentials.php` agregue luego del `include` los tags que requier
 ### Release directa
 ```
 <?php
-
-	include('./library/core.php');
+include('./library/core.php');
 	$token = "";	
  	$user_id = "";
 ?>
