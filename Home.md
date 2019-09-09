@@ -21,7 +21,7 @@ Si bien, el método de integración es distinto, el código es el mismo.
 
 En ambos casos, recomiendo que si no utiliza `credentials.php` agregue luego del `include` los tags que requiera para autentificar o utilizar las Funciones. 
 
-Release directa
+### Release directa
 ```
 <?php
 
@@ -29,8 +29,8 @@ Release directa
 	// $token = "";	
 	// $user_id = "";
 ?>
-
-Composer:
+```
+### Composer:
 
 ```
 <?php
