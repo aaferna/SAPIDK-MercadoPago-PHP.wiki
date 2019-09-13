@@ -9,6 +9,9 @@ Te comento que estoy armando de a poco la informacion de ese SDK. Porfavor, tenm
   - [Hyper Link](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Hyper-Link)
   - [Point](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Point)
   - [QR](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/QR)
+    - [fixed_amount](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/QR#fixed_amount)
+
+
   - [Suscripciones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Suscripciones)
 + [Instant Pay Notification](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/IPN)
 
