@@ -71,3 +71,11 @@ include('./library/core.php');
 
 ?>
 ```
+
+### Referencias
+
+#### fixed_amount
+
+`fixed_amount` está pensado para tener dos métodos de venta o de aplicación 100% distintos, si el valor queda en *__true__* logras que únicamente vos indiques que tiene que pagar el cliente en cualquier momento del escenario y me refiero a escenario ya que Mercado Pago, una vez que escaneas el QR, te menciona "Indícale al vendedor que ya escaneaste el QR", sea antes o después de ese mensaje, el QR esperara que vos ingreses el pago por *__POST__* y si es *__false__* el cliente o vos podrán ingresar el valor a cobrar, la diferencia es que si el cliente pone el precio no tendrás "external_reference", pero si lo mandas por la funcion si, por lo que de esa forma tendrá el retorno y el estado del pago. 
+
+Ref: [issue #1](https://github.com/gusgeek/SAPIDK-MercadoPago/issues/1)
