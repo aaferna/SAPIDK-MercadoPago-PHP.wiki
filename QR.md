@@ -35,26 +35,38 @@ Enviamos la solicitud de pago al QR (Caja)
 
 include('./library/core.php');
 
-	$external_id = $_GET['external_id'];
+
+// Valores que envio al ARRAY
+
+	$referenciainterna = "";
+	$titulodelaventa = "";
+	$preciodelaventa = "";
+
+// Valores que envio en URL
+
+	$user_id = "";
+	$referenciadelqr = ""; // external_id indicado cuando creaste el qr
+
+// Array Data con la informacion requerida para la Venta
 
 	$dataArray = array (
-		// 'external_reference' => "REFERENCIA PARA IDENFICAR LA VENTA CUANDO IPN",
-		// 'notification_url' => "URL A IPN",
-		'items' =>
-			array (
-					0 =>
-					array (
-						'title' => 'Pago Presencial',
-						'currency_id' => 'ARS',
-						'unit_price' => $_GET['unit_price'], // NO STRING Precio de la venta
-						'quantity' => 1,
-					),
-			),
+	  // 'external_reference' => $referenciainterna,
+	  // 'notification_url' => "",
+	  'items' =>
+		array (
+		    0 =>
+		    array (
+		      'title' => $titulodelaventa,
+		      'currency_id' => 'ARS',
+		      'unit_price' => $preciodelaventa, 
+		      'quantity' => 1,
+		    ),
+		),
 	);
 
-	$url = $qrPost.$user_id."/".$external_id; // Condicionado por user_id y external_id
+// Funcion al QR
 
-	$response = post($qrlist, $dataArray, $token);
+	$response = post($qrPost.$user_id."/".$referenciadelqr, $dataArray, $token);
 
 ?>
 ```
