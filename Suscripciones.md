@@ -32,4 +32,4 @@ Luego de mucho experimentar, Mercado Pago cuando se suscribe un cliente, crea un
 
 Todo esto, lo pueden manejar con IPN Manager, luego en las condiciones de cada uno sabra como manipular los datos que recibe.
 
-Pueden ver IPN Manager desde Aqui:[IPN Manager en Git](https://github.com/gusgeek/SAPIDK-MercadoPago/blob/master/Ejemplos/IPN%20Manager/ipnManager.php)
+Pueden ver IPN Manager desde Aqui: [IPN Manager en Git](https://github.com/gusgeek/SAPIDK-MercadoPago/blob/master/Ejemplos/IPN%20Manager/ipnManager.php)
