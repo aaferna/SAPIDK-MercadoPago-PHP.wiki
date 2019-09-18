@@ -26,3 +26,10 @@ include('./library/core.php');
 
 ?>
 ```
+
+### ¿Como recibo y analizo el pago?
+Luego de mucho experimentar, Mercado Pago cuando se suscribe un cliente, crea un `regular_payment` de $2 para verificar la tarjeta y automáticamente lo devuelve. Luego de ahí, uno lo puede manejar con con TAG `recurring_payment` para identificar y manejar los pagos que vengan cobros posteriores al regular_payment de prueba. 
+
+Todo esto, lo pueden manejar con IPN Manager, luego en las condiciones de cada uno sabra como manipular los datos que recibe.
+
+Pueden ver IPN Manager desde Aqui:[IPN Manager en Git](https://github.com/gusgeek/SAPIDK-MercadoPago/blob/master/Ejemplos/IPN%20Manager/ipnManager.php)
