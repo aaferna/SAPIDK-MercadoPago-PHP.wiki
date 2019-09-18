@@ -28,8 +28,12 @@ include('./library/core.php');
 ```
 
 ### ¿Como recibo y analizo el pago?
-Luego de mucho experimentar, Mercado Pago cuando se suscribe un cliente, crea un `regular_payment` de $2 para verificar la tarjeta y automáticamente lo devuelve. Luego de ahí, uno lo puede manejar con con TAG `recurring_payment` para identificar y manejar los pagos que vengan cobros posteriores al regular_payment de prueba. 
+Al momento de suscribir a un nuevo cliente, mediante el Link que generamos en la función anterior, Mercado Pago ejecuta un pago con el método `regular_payment` de $2 automatico, donde cobra y devuelve el mismo para verificar la tarjeta.
+Esto, el IPN lo recibe como tal ya que nos sirve a nosotros para poder darle paso a nuestro sistema de que la suscripción fue correctamente realizada. 
+De ser asi, nosotros tendriamos que recibir un pago con el Tag `approved` y luego el mismo con el Tag `refound`.
 
-Todo esto, lo pueden manejar con IPN Manager, luego en las condiciones de cada uno sabra como manipular los datos que recibe.
+Es desde aqui, que uno lo puede manejar con con el metodo `recurring_payment` para identificar y manejar los pagos que vengan cobros posteriores al regular_payment de prueba. 
 
-Pueden ver IPN Manager desde Aqui: [IPN Manager en Git](https://github.com/gusgeek/SAPIDK-MercadoPago/blob/master/Ejemplos/IPN%20Manager/ipnManager.php)
+Si uno analiza la respuesta del IPN sabra que puede obtener el pagador de esta suscripcion, entendiendo que todos los pagos con tarjetas tiene que ser a nombre del titular de la tarjeta, cuando recibamos el IPN recibimos quien lo pago y el External References, Suficientes para poder manegar los pagos recurrentes desde nuestro sistema, quiero decir, identificar al cliente, la suscripción y el estado del pago. 
+
+Pueden ver IPN Manager desde: [IPN Manager en Git](https://github.com/gusgeek/SAPIDK-MercadoPago/blob/master/Ejemplos/IPN%20Manager/ipnManager.php)
