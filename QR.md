@@ -18,7 +18,7 @@ include('./library/core.php');
 
 	$dataArray = array(
 		'name' => $_REQUEST['nombreqr'], // Nombre del QR / Caja
-		'fixed_amount' => false, // Elegir si el cliente puede modificar o poner el precio  
+		'fixed_amount' => false, // Elegir si el cliente puede poner el precio  
 		'external_id' => $_REQUEST['external_id'], // ID por el cual va a identificarlo internamente, le recomendamos usar mt_rand(3,20000)
 	);
 
