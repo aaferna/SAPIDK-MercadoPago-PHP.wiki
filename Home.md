@@ -14,3 +14,4 @@ Puedes obtener este paquete simplemente descargarlo de las [Releases](https://gi
 
 3. Comprendo la diferencia entre el SDK original y este proyecto, pero en pocos Kb tenemos resueltas 4 herramienta de pago por ahora. Agradeceria criticas constructivas y la colaboracion en el debug o lo que fuere.
 
+4. Recomiendo que ejecuten el Ejemplo "General 1.0" bajo un servidor con PHP para la entera funcionalidad, Pueden ver mas de este ejemplo [Ingresando Aquí](https://github.com/gusgeek/SAPIDK-MercadoPago/tree/master/Ejemplos/General%201.0)
