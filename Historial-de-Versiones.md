@@ -1,0 +1,21 @@
+En esta pagina verán como fue avanzando cada versión Release y a que tener cuenta de como trabaja el proyecto, si sufrió una modificación o si se perdió / re-nombro / elimino / cambio una función.
+
+
+## Versiones
+
+### [v1.0.1](https://github.com/gusgeek/SAPIDK-MercadoPago/tree/1.0.1)
+Desde IPN Manager podremos identificar y manejar los escenarios de Suscripciones o `recurrent_payment`
+Mas Informacion en [Wiki > Suscripciones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Suscripciones#como-recibo-y-analizo-el-pago)
+
+### [v1.0](https://github.com/gusgeek/SAPIDK-MercadoPago/tree/1.0)
+
+Versión Inicial del Proyecto
+En esta version podrán conocer a SAPI-DK MP 
+
+Actualmente solo se puede 
+
++ Listar, Crear y Cobrar QR`s
++ Listar y Cobrar Points
++ Crear Links de Pago
++ Crear Links de Suscripciones
++ Dispone de IPN Manager un IPN declarado hecho y derecho
