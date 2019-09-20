@@ -3,11 +3,11 @@ En esta pagina verán como fue avanzando cada versión Release y a que tener cue
 
 ## Versiones
 
-### [v1.0.1](https://github.com/gusgeek/SAPIDK-MercadoPago/tree/1.0.1)
+### [v1.0.1](https://github.com/gusgeek/SAPIDK-MercadoPago/releases/tag/1.0.1)
 Desde IPN Manager podremos identificar y manejar los escenarios de Suscripciones o `recurrent_payment`
 Mas Informacion en [Wiki > Suscripciones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Suscripciones#como-recibo-y-analizo-el-pago)
 
-### [v1.0](https://github.com/gusgeek/SAPIDK-MercadoPago/tree/1.0)
+### [v1.0](https://github.com/gusgeek/SAPIDK-MercadoPago/releases/tag/1.0)
 
 Versión Inicial del Proyecto
 En esta version podrán conocer a SAPI-DK MP 
