@@ -8,3 +8,4 @@
      - [fixed_amount](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/QR#fixed_amount)
    - [Suscripciones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Suscripciones)
 + [Instant Pay Notification](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/IPN)
++ [Historial de Versiones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Historial-de-Versiones)
