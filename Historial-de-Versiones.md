@@ -3,6 +3,9 @@ En esta pagina verán como fue avanzando cada versión Release y a que tener cue
 
 ## Versiones
 
+### [v1.0.2](https://github.com/gusgeek/SAPIDK-MercadoPago/releases/tag/1.0.2)
+Rediseño de los Ejemplos mas claros y funcionales
+
 ### [v1.0.1](https://github.com/gusgeek/SAPIDK-MercadoPago/releases/tag/1.0.1)
 Desde IPN Manager podremos identificar y manejar los escenarios de Suscripciones o `recurrent_payment`
 Mas Informacion en [Wiki > Suscripciones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Suscripciones#como-recibo-y-analizo-el-pago)
