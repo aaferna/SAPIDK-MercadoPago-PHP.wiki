@@ -119,3 +119,38 @@ $dataArray = array (
 			),
 );
 ```
+
+### Links con Vencimientos
+
+Le podemos dar una vida util a cada link, esto resulta util si queremos tener controlado el canal de cobro.
+Se realiza de la siguiente manera:
+
+```
+$datetime = new DateTime(date("Y-m-d H:i:s.uP"));
+
+$dataArray = array (
+
+'binary_mode' => true,
+// vence a loas 30 minutos
+'expires' => true,
+'expiration_date_from' => date("Y-m-d\TH:i:s") . substr((string)microtime(), 1, 4).date('P'),
+'expiration_date_to' =>  date("Y-m-d\TH:i:s", +strtotime("+30 minutes")) . substr((string)microtime(), 1, 4).date('P'),
+'items' =>  array (
+		0 =>
+			array (
+				'id' => 202030,
+				'title' => 30,
+				'category_id' => "services",
+				'quantity' => 1,
+				'currency_id' => "ARS",
+				'unit_price' => 12
+			),
+    ),
+'payer' =>
+	array (
+	      'name' => "test ",
+	      'surname' => 'user',
+	      'email' => "test@user.com"
+	    ),
+);
+```
