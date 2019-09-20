@@ -46,3 +46,76 @@ $dataArray = array (
 
 ?>
 ```
+
+
+### Variables de Array
+
+Dejo aqui, un Roadmap listo para usar de todas las variables que podemos incluir en nuestro "dataArray"
+```
+$dataArray = array (
+
+	'additional_info' => '',
+	'auto_return' => '',
+	'back_urls' => 
+
+		array (
+			'failure' => '',
+			'pending' => '',
+			'success' => '',
+		),
+
+	'binary_mode' => true,
+	'expiration_date_from' => NULL,
+	'expiration_date_to' => NULL,
+	'expires' => false,
+	'external_reference' => '',
+	'items' => 
+		array (
+			0 => 
+			array (
+				'id' => '',
+				'currency_id' => 'ARS',
+				'title' => 'prueba2',
+				'picture_url' => '',
+				'description' => '',
+				'category_id' => 'services',
+				'quantity' => 1,
+				'unit_price' => 150,
+			),
+		),
+	'notification_url' => NULL,
+	'payer' => 
+		array (
+			'phone' => 
+				array (
+					'area_code' => '',
+					'number' => '',
+				),
+			'address' => 
+				array (
+					'zip_code' => '',
+					'street_name' => '',
+					'street_number' => NULL,
+				),
+			'email' => 'mail@gmail.com',
+			'identification' => 
+				array (
+					'number' => '',
+					'type' => '',
+				),
+		'name' => 'Agustin',
+		'surname' => 'fernandez'
+		),
+		'shipments' => 
+			array (
+				'receiver_address' => 
+					array (
+						'floor' => '',
+						'zip_code' => '',
+						'street_name' => '',
+						'apartment' => '',
+						'street_number' => NULL,
+					),
+			),
+);
+```
