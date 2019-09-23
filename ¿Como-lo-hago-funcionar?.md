@@ -2,7 +2,7 @@ Bien, acá dependemos de cada proyecto, pero detallare las opciones que tenemos 
 
 __Antes de continuar:__ Si nosotros miramos index.php y actions.php de los ejemplos [Ejemplos/General 1.0](https://github.com/gusgeek/SAPIDK-MercadoPago/tree/master/Ejemplos/General%201.0) tendremos funciones basadas en formularios con __*$_GET*__ ya estipuladas para ejemplo.
 
-Segun el POST, dependemos de una funcion distinta en la cual ejecutaremos la consulta.
+Según el POST, dependemos de una función distinta en la cual ejecutaremos la consulta.
 
 | Funcion | Accion | Elementos |
 | ------ | ----------- |----------- |
@@ -11,7 +11,7 @@ Segun el POST, dependemos de una funcion distinta en la cual ejecutaremos la con
 | `post`|Ejecuta un POST con ARRAY  | `$url, $array, $token`  |
 | `deletePoint`|Exclusivo de Point, libera device_name para otro pago | `$url, $device_name, $token`  |
 
-Mas explicito, dejare un cuadro para el desgloce de funciones
+Mas explicito, dejare un cuadro para el desglose de funciones
 
 + Acción es la referencia que tenemos que usar en la función de PHP
 
@@ -23,15 +23,15 @@ Todos los casos, actualmente, responden un ___JSON___ pero ya están listos para
 
 | Accion | POST | Funcion | Condicionado | Descripcion |
 | ------ | ----------- | ----------- |----------- | ----------- |
-| __$ipn__   |id|`responseid($ipn, $_REQUEST['id'], $token)`|| Recibe la notificacion desde MercadoPago o la Consultamos |
-| __$category__ ||`responsesimple($category, $token)`|| Obtiene las categorias autorizadas para ventas |
-| __$qrlist__||`responsesimple($qrlist, $token)`|| Enlista los QR's disponibles  |
+| __$ipn__   |id|`responseid($ipn, $_REQUEST['id'], $token)`|| Recibe la notificación desde MercadoPago o la Consultamos |
+| __$category__ ||`responsesimple($category, $token)`|| Obtiene las categorías autorizadas para ventas |
+| __$qrlist__||`responsesimple($qrlist, $token)`|| En lista los QR's disponibles  |
 | __$qrnuevo__|array|`post($qrlist, $_REQUEST['array'], $token)`||Crea un nuevo QR'  |
-| __$qractiva__|array|`post($qrPost.$user_id."/".$external_id, $_REQUEST['array'], $token)`|Si por URL a tener user_id y external_id| Envia la solicitud de pago al QR indicado  |
-| __$devicesPoint__||`responsesimple($devicesPoint, $token)`||Enlista los Points sincronizados a la Cuenta|
-| __$pointActive__|array|`post($pointActive, $_REQUEST['array'], $token)`||Envia la solicitud de pago al Point indicado|
+| __$qractiva__|array|`post($qrPost.$user_id."/".$external_id, $_REQUEST['array'], $token)`|Si por URL a tener user_id y external_id| Envía la solicitud de pago al QR indicado  |
+| __$devicesPoint__||`responsesimple($devicesPoint, $token)`||En lista los Points sincronizados a la Cuenta|
+| __$pointActive__|array|`post($pointActive, $_REQUEST['array'], $token)`||Envía la solicitud de pago al Point indicado|
 | __$pointDelete__ |device_name|`deletePoint($pointDelete, $_REQUEST['device_name'], $token)`||Elimina la solicitud de pago del Point Indicado|
 | __$hlink__ |array|`post($link, $_REQUEST['array'], $token)`||Crea link de solicitud de Pago con Checkout de MP|
-| __$suscriptionscreate__ |array|`post($suscriptionscreate, $_REQUEST['array'], $token)`||Crea una nueva suscripcion |
+| __$suscriptionscreate__ |array|`post($suscriptionscreate, $_REQUEST['array'], $token)`||Crea una nueva suscripción |
 
 Ya tienes la base, para empezar.
