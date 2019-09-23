@@ -26,8 +26,8 @@ Todos los casos, actualmente, responden un ___JSON___ pero ya están listos para
 | __$ipn__   |id|`responseid($ipn, $_REQUEST['id'], $token)`|| Recibe la notificación desde MercadoPago o la Consultamos |
 | __$category__ ||`responsesimple($category, $token)`|| Obtiene las categorías autorizadas para ventas |
 | __$qrlist__||`responsesimple($qrlist, $token)`|| En lista los QR's disponibles  |
-| __$qrnuevo__|array|`post($qrlist, $_REQUEST['array'], $token)`||Crea un nuevo QR'  |
-| __$qractiva__|array|`post($qrPost.$user_id."/".$external_id, $_REQUEST['array'], $token)`|Si por URL a tener user_id y external_id| Envía la solicitud de pago al QR indicado  |
+|__$qrlist__ |array|`post($qrlist, $_REQUEST['array'], $token)`||Crea un nuevo QR'  |
+| __$qrPost__|array|`post($qrPost.$user_id."/".$external_id, $_REQUEST['array'], $token)`|Si por URL a tener user_id y external_id| Envía la solicitud de pago al QR indicado  |
 | __$devicesPoint__||`responsesimple($devicesPoint, $token)`||En lista los Points sincronizados a la Cuenta|
 | __$pointActive__|array|`post($pointActive, $_REQUEST['array'], $token)`||Envía la solicitud de pago al Point indicado|
 | __$pointDelete__ |device_name|`deletePoint($pointDelete, $_REQUEST['device_name'], $token)`||Elimina la solicitud de pago del Point Indicado|
