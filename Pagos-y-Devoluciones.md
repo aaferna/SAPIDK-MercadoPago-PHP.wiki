@@ -192,7 +192,6 @@ Esta se ejecuta de la siguiente Forma
 	include('./library/core.php');
 
 	$idTransaccion = $_REQUEST['id'];
-	$mondoDevolucion =  $_REQUEST['monto'];
 
 	$dataArray = array(
 		'payment_id' => $idTransaccion
