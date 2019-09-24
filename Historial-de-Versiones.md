@@ -3,6 +3,11 @@ En esta pagina verán como fue avanzando cada versión Release y a que tener cue
 
 ## Versiones
 
+
+### [v1.1.0](https://github.com/gusgeek/SAPIDK-MercadoPago/releases/tag/1.1.0)
+Ahora es posible realizar la consulta de un pago y realizar devoluciones del valor total.
+Más información, en la [Wiki](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Pagos-y-Devoluciones)
+
 ### [v1.0.2](https://github.com/gusgeek/SAPIDK-MercadoPago/releases/tag/1.0.2)
 Re-diseño de los Ejemplos: mas claros y funcionales
 Recomendamos ejecutar "General 1.0" en un servidor PHP para poder ejecutar todas las pruebas correctamente.
