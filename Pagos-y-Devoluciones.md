@@ -191,14 +191,14 @@ Esta se ejecuta de la siguiente Forma
 
 	include('./library/core.php');
 
-	$idTransaccion = $_REQUEST['id'];
+	$payment_id= $_REQUEST['id'];
 
 	$dataArray = array(
-		'payment_id' => $idTransaccion
+		'payment_id' => $payment_id
 	);
 
 
-	$response = post($payment."/".$idTransaccion."/refunds", $array, $token);
+	$response = post($payment."/".$payment_id."/refunds", $array, $token);
 
 ?>
 ```
