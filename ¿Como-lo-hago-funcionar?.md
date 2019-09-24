@@ -26,12 +26,14 @@ Todos los casos, actualmente, responden un ___JSON___ pero ya están listos para
 | __$ipn__   |id|`responseid($ipn, $_REQUEST['id'], $token)`|| Recibe la notificación desde MercadoPago o la Consultamos |
 | __$category__ ||`responsesimple($category, $token)`|| Obtiene las categorías autorizadas para ventas |
 | __$qrlist__||`responsesimple($qrlist, $token)`|| En lista los QR's disponibles  |
-|__$qrlist__ |array|`post($qrlist, $_REQUEST['array'], $token)`||Crea un nuevo QR'  |
-| __$qrPost__|array|`post($qrPost.$user_id."/".$external_id, $_REQUEST['array'], $token)`|Si por URL a tener user_id y external_id| Envía la solicitud de pago al QR indicado  |
+|__$qrlist__ |array|`post($qrlist, $array, $token)`||Crea un nuevo QR'  |
+| __$qrPost__|array|`post($qrPost.$user_id."/".$external_id, $array, $token)`|Si por URL a tener user_id y external_id| Envía la solicitud de pago al QR indicado  |
 | __$devicesPoint__||`responsesimple($devicesPoint, $token)`||En lista los Points sincronizados a la Cuenta|
-| __$pointActive__|array|`post($pointActive, $_REQUEST['array'], $token)`||Envía la solicitud de pago al Point indicado|
+| __$pointActive__|array|`post($pointActive, $array, $token)`||Envía la solicitud de pago al Point indicado|
 | __$pointDelete__ |device_name|`deletePoint($pointDelete, $_REQUEST['device_name'], $token)`||Elimina la solicitud de pago del Point Indicado|
-| __$hlink__ |array|`post($link, $_REQUEST['array'], $token)`||Crea link de solicitud de Pago con Checkout de MP|
-| __$suscriptionscreate__ |array|`post($suscriptionscreate, $_REQUEST['array'], $token)`||Crea una nueva suscripción |
+| __$hlink__ |array|`post($link, $array, $token)`||Crea link de solicitud de Pago con Checkout de MP|
+| __$suscriptionscreate__ |array|`post($suscriptionscreate, $array, $token)`||Crea una nueva suscripción |
+| __$payment__ |id|`responseid($payment, $_REQUEST['id'], $token)`||Consulta una transacción realizada |
+| __$payment__ |array|`post($payment."/".$payment_id."/refunds", $array, $token)`|Si por URL a tener payment_id|Realiza la devolución de un pago |
 
 Ya tienes la base, para empezar.
