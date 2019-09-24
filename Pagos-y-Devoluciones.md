@@ -20,7 +20,7 @@ Cualquiera de los dos métodos son eficientes, simplemente hay que analizar cada
 
 	include('./library/core.php');
 
-	print_r(responseid($payment, $_REQUEST['id'], $token));
+	$response = responseid($payment, $_REQUEST['id'], $token);
 
 ?>
 ```
@@ -199,7 +199,7 @@ Esta se ejecuta de la siguiente Forma
 	);
 
 
-	print_r(post($payment."/".$idTransaccion."/refunds", $array, $token));
+	$response = post($payment."/".$idTransaccion."/refunds", $array, $token);
 
 ?>
 ```
