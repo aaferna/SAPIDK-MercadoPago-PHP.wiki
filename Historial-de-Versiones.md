@@ -3,6 +3,9 @@ En esta pagina verán como fue avanzando cada versión Release y a que tener cue
 
 ## Versiones
 
+### [v1.2.1](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/1.2.1)
++ Ahora se puede obtener respuestas __*400*__ si la consulta falla o le falta algún dato
+
 ### [v1.2.0](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/1.2.0)
 + Ahora se puede obtener información adicional de Mercado Pago/Libre acerca de un Usuario mas info en [Wiki](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Usuarios)
 + Ahora en los ejemplos General 1.0 esta Pago y Devoluciones, y Usuarios
