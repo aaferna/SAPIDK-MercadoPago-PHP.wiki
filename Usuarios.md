@@ -1,6 +1,6 @@
 Con esta herramienta, podemos obtener información sobre los usuarios de MercadoLibre. Los atributos privados se muestran solo si el usuario está autenticado y autorizado.
 
-Es una forma mas de verificar y tener mas completo un perfil de usuarios. Si bien, para poder realizarlo tenemos que tener un User ID, se puede conseguir fácilmente usando este SDK mediante IPN ($response['collection']['payer']['id']) o por Payment ($response['payer']['id'])
+Es una forma mas de verificar y tener mas completo un perfil de usuarios. Si bien, para poder realizarlo tenemos que tener un User ID, se puede conseguir fácilmente usando este SDK mediante IPN (``$response['collection']['payer']['id']``) o por Payment (``$response['payer']['id']``)
 
 Este se puede ejecutar de la siguiente manera
 
