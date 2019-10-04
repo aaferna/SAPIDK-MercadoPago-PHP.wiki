@@ -9,4 +9,5 @@
    - [Suscripciones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Suscripciones)
 + [Instant Pay Notification](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/IPN)
 + [Pagos y Devoluciones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Pagos-y-Devoluciones)
++ [Usuarios](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Usuarios)
 + [Historial de Versiones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Historial-de-Versiones)
