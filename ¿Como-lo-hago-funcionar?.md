@@ -35,5 +35,6 @@ Todos los casos, actualmente, responden un ___JSON___ pero ya están listos para
 | __$suscriptionscreate__ |array|`post($suscriptionscreate, $array, $token)`||Crea una nueva suscripción |
 | __$payment__ |id|`responseid($payment, $_REQUEST['id'], $token)`||Consulta una transacción realizada |
 | __$payment__ |array|`post($payment."/".$payment_id."/refunds", $array, $token)`|Si por URL a tener payment_id|Realiza la devolución de un pago |
+| __$user__ |id|`responseid($user, $_REQUEST['id'], $token)`||Consulta un user_id |
 
 Ya tienes la base, para empezar.
