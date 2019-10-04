@@ -3,19 +3,22 @@ En esta pagina verán como fue avanzando cada versión Release y a que tener cue
 
 ## Versiones
 
+### [v1.2.0](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/1.2.0)
++ Ahora se puede obtener información adicional de Mercado Pago/Libre acerca de un Usuario mas info en [Wiki](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Usuarios)
++ Ahora en los ejemplos General 1.0 esta Pago y Devoluciones, y Usuarios
 
 ### [v1.1.0](https://github.com/gusgeek/SAPIDK-MercadoPago/releases/tag/1.1.0)
-Ahora es posible realizar la consulta de un pago y realizar devoluciones del valor total.
-Más información, en la [Wiki](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Pagos-y-Devoluciones)
++ Ahora es posible realizar la consulta de un pago y realizar devoluciones del valor total.
++ Más información, en la [Wiki](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Pagos-y-Devoluciones)
 
 ### [v1.0.2](https://github.com/gusgeek/SAPIDK-MercadoPago/releases/tag/1.0.2)
-Re-diseño de los Ejemplos: mas claros y funcionales
-Recomendamos ejecutar "General 1.0" en un servidor PHP para poder ejecutar todas las pruebas correctamente.
-Para verlos ingrese [aquí](https://github.com/gusgeek/SAPIDK-MercadoPago/tree/master/Ejemplos/General%201.0)
++ Re-diseño de los Ejemplos: mas claros y funcionales
++ Recomendamos ejecutar "General 1.0" en un servidor PHP para poder ejecutar todas las pruebas correctamente.
++ Para verlos ingrese [aquí](https://github.com/gusgeek/SAPIDK-MercadoPago/tree/master/Ejemplos/General%201.0)
 
 ### [v1.0.1](https://github.com/gusgeek/SAPIDK-MercadoPago/releases/tag/1.0.1)
-Desde IPN Manager podremos identificar y manejar los escenarios de Suscripciones o `recurrent_payment`
-Mas Informacion en [Wiki > Suscripciones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Suscripciones#como-recibo-y-analizo-el-pago)
++ Desde IPN Manager podremos identificar y manejar los escenarios de Suscripciones o `recurrent_payment`
++ Mas Informacion en [Wiki > Suscripciones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Suscripciones#como-recibo-y-analizo-el-pago)
 
 ### [v1.0](https://github.com/gusgeek/SAPIDK-MercadoPago/releases/tag/1.0)
 
