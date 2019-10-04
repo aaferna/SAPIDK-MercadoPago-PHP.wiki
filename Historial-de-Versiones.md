@@ -8,8 +8,7 @@ En esta pagina verán como fue avanzando cada versión Release y a que tener cue
 + Ahora en los ejemplos General 1.0 esta Pago y Devoluciones, y Usuarios
 
 ### [v1.1.0](https://github.com/gusgeek/SAPIDK-MercadoPago/releases/tag/1.1.0)
-+ Ahora es posible realizar la consulta de un pago y realizar devoluciones del valor total.
-+ Más información, en la [Wiki](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Pagos-y-Devoluciones)
++ Ahora es posible realizar la consulta de un pago y realizar devoluciones del valor total, más información, en la [Wiki](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Pagos-y-Devoluciones)
 
 ### [v1.0.2](https://github.com/gusgeek/SAPIDK-MercadoPago/releases/tag/1.0.2)
 + Re-diseño de los Ejemplos: mas claros y funcionales, recomiendo ejecutar "General 1.0" en un servidor PHP para poder ejecutar todas las pruebas correctamente. Para verlos ingrese [aquí](https://github.com/gusgeek/SAPIDK-MercadoPago/tree/master/Ejemplos/General%201.0)
