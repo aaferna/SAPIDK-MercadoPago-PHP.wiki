@@ -12,6 +12,8 @@ Puedes obtener este paquete simplemente descargarlo de las [Releases](https://gi
 
 2. Cada uno puede manejar el core.php de la forma que mejor le convenga, con que solo este el include de genius.php y declarado $token y $user_id sera suficiente el uso de este SDK
 
-3. Comprendo la diferencia entre el SDK original y este proyecto, pero en pocos Kb tenemos resueltas 4 herramienta de pago por ahora. Agradeceria criticas constructivas y la colaboracion en el debug o lo que fuere.
+3. Comprendo la diferencia entre el SDK original y este proyecto, pero en pocos Kb tenemos resueltas 4 herramienta de pago por ahora. Agradecería criticas constructivas y la colaboración en el debug o lo que fuere.
 
 4. Recomiendo que ejecuten el Ejemplo "General 1.0" bajo un servidor con PHP para la entera funcionalidad, Pueden ver mas de este ejemplo [Ingresando Aquí](https://github.com/gusgeek/SAPIDK-MercadoPago/tree/master/Ejemplos/General%201.0)
+
+5. Errores __*400*__: Estos se pueden producir por la falta de algún dato o algún problema en el Servidor / Internet / URL, en ese caso recomiendo que verifiquen bien los datos que envían.
