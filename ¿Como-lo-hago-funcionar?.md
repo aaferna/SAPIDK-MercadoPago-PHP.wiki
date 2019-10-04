@@ -1,6 +1,6 @@
 Bien, acá dependemos de cada proyecto, pero detallare las opciones que tenemos actualmente.
 
-__Antes de continuar:__ Si nosotros miramos index.php y actions.php de los ejemplos [Ejemplos/General 1.0](https://github.com/gusgeek/SAPIDK-MercadoPago/tree/master/Ejemplos/General%201.0) tendremos funciones basadas en formularios con __*$_GET*__ ya estipuladas para ejemplo.
+__Antes de continuar:__ Si nosotros miramos  los ejemplos de [Ejemplos/General 1.0](https://github.com/gusgeek/SAPIDK-MercadoPago/tree/master/Ejemplos/General%201.0) tendremos funciones basadas en formularios con __*$_GET*__ ya trabajadas para ejemplo.
 
 Según el POST, dependemos de una función distinta en la cual ejecutaremos la consulta.
 
