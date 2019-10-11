@@ -154,3 +154,26 @@ $dataArray = array (
 	    ),
 );
 ```
+
+### Mercado Envios
+
+Mediante Hyper Links podemos gestionar envios mediante Mercado Envios. Nosotros enviamos los datos del "paquete" mediante API y el Cliente carga los datos de envio en la pasarela de pagos de Mercado Pago. Mediante este, se calcula el costo de envio y se cobra todo en un mismo pago.
+
+Al recibir el pago queda habilitado el Voucher de envio del Correo en el panel de Mercado Pago listo para pegar en  el paquete y enviarlo por correo.
+
+Nosotros podemos ejecutar esto agregando el siguiente Array a nuestro dataArray
+
+```
+"shipments" => array(
+	"mode" => "me2",
+	"dimensions" => "10x10x10,1500",
+	"receiver_address" => array(
+		"zip_code" => "1655",
+		"street_name" => "12 de Mayo",
+		"street_number" => "2468",
+		"floor" => null,
+		"apartment" => null
+
+	)
+),
+```
