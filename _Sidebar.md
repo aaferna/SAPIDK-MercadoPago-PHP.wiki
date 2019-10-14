@@ -1,5 +1,5 @@
 ## Indice
-+ [¿Como Empiezo?](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/%C2%BFComo-Empiezo%3F)
++ [¿Como Empiezo?](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Como-Empiezo)
 + [¿Como lo hago funcionar?](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/%C2%BFComo-lo-hago-funcionar%3F)
 + Medios de Pago
    - [Hyper Link](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Hyper-Link)
