@@ -23,7 +23,7 @@ La forma de empezar a trabajar es de la siguiente manera:
 $dataArray = array(
 
 	"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
-	"user_id" => "264344950",
+	"user_id" => "264334950",
 		"get" => array( 
 			'user' => true,
 			'id' => "264334950" 
