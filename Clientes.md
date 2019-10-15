@@ -110,3 +110,18 @@ $dataArray = array(
 		),
 	);
 ```
+
+### Eliminar Cliente
+
+Usando el ID generado, lo indicamos para eliminar explícitamente ese usuario, nos responderá un array con los mismos datos como si una consulta o creacion se tratase
+
+```
+$dataArray = array(
+
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+	"delete" => array(
+		'customers' =>  "116145032-LGoQXCOsd0NLF5"
+	),
+);
+```
