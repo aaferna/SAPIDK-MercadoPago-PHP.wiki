@@ -1,8 +1,6 @@
-Te comento que estoy armando de a poco la informacion de ese SDK. Porfavor, tenme paciencia. Si encuentras algo fuera de lugar o quieres ayudarme con algo crea un Issue con el tag Idea. 
+Te comento que estoy armando de a poco la información de ese SDK. Porfavor, tenme paciencia. Si encuentras algo fuera de lugar o quieres ayudarme con algo crea un Issue con el tag Idea. 
 
-### Tal vez te interese ver [¿Como Empiezo?](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/%C2%BFComo-Empiezo%3F)
-
-## Obtenelo
+## Obtenerlo
 
 Puedes obtener este paquete simplemente descargarlo de las [Releases](https://github.com/gusgeek/SAPIDK-MercadoPago/releases/latest)
 
