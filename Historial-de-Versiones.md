@@ -14,8 +14,6 @@ La nueva SDK esta pensada para ser mas optima y sencilla
 + Ahora se puede Crear - Listar y Buscar Clientes
 + Ahora se puede Crear y Buscar Tarjetas 
 
-+ Ahora es una única función 
-+ Las consultas son a través de un ARRAY 
 
 ### [v1.2.2](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/1.2.2)
 + Se agrega la documentación para esta version 1.x.x
