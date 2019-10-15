@@ -2,14 +2,16 @@ IPN o Instant Pay Notification es la herramienta que utilizaremos para que Merca
 En esta oportunidad recibimos el numero de la venta por __*$_REQUEST*__
 
 ```
-<?php
+$dataArray = array(
 
-  include('./library/core.php');
-  $response = responseid($ipn, $_REQUEST['id'], $token);
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+	"get" => array( 
+		'user' => true,
+		'id' => "264344950" 
+	),
 
-  print_r($response);
-
-?>
+);
 ```
 
 Esto, nos responde lo siguiente
@@ -114,4 +116,4 @@ Las respuestas de las funciones se puede trabajar por niveles, inicialmente agar
 
 La forma de obtener el dato, es poner entre corchetes el nivel del array y así llegar hasta lo que nos interesa obtener.  
 
-El ejemplo de IPN, es el más sencillo, pero pueden aparecer distintos escenarios en el que será necesario manejar alguna que otra variable, aca los invito a que miren [IPN Manager](https://github.com/gusgeek/SAPIDK-MercadoPago/blob/master/Ejemplos/IPN%20Manager/ipnManager.php) para que vean los tres escenarios posibles _(recurring_payment, pos_payment, regular_payment)_ y sus variables.
+El ejemplo de IPN, es el más sencillo, pero pueden aparecer distintos escenarios en el que será necesario manejar alguna que otra variable, aca los invito a que miren [IPN Manager](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/blob/master/library/ipn.php) para que vean los tres escenarios posibles _(recurring_payment, pos_payment, regular_payment)_ y sus variables.
