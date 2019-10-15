@@ -23,4 +23,5 @@ print_r(sapidk_mp($dataArray));
 ```
 
 La única función a utilizar es `sapidk_mp($dataArray);` según como tengamos armado nuestro array será la respuesta que reciba el mismo ya que en la estructura del mismo declararemos lo que queremos hacer. 
-Recomiendo utilizar `$response = sapidk_mp($dataArray);` para tener bien ordenado el codigo, luego de ahí elegir si hacer un `print_r($response);` o si trabajar por respuesta en array 
+Recomiendo utilizar `$response = sapidk_mp($dataArray);` para tener bien ordenado el codigo, luego de ahí elegir si hacer un `print_r($response);` o si trabajar por respuesta en array. 
+En cada ejemplo que está documentado desde aquí, vera directamente el array a utilizar en la función. 
