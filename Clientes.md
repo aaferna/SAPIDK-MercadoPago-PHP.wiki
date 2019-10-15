@@ -1,0 +1,79 @@
+Mediante el SDK podremos crear una cartera de Clientes para luego asociarlos a pagos o asociar tarjetas de credito o debito para cobrar pagos sin CVV (Lo que seria la nueva version de Suscripciones)
+
+La forma de crear un cliente es la siguiente
+
+```
+$dataArray = array(
+
+		"accessToken" => "APP_USR-1512413086135942-081220-8b0cb3af04c2567f7bb8d09779aefba5-264344950",
+		"user_id" => "264344950",
+			"post" => array(
+				'customers' =>  "create",
+				'data' => array(
+					"email" => "agustinalejandrofernandez@mail.com.ar",
+					"first_name" => "agustin",
+					"last_name" => "fernandez",
+					"phone" => array(
+						"area_code" => "11",
+						"number" => "23923157",
+					),
+
+					"identification"=> array(
+						"type" => "DNI",
+						"number" => "34684457",
+					),
+				),
+			),
+		);
+```
+
+Luego, nos devolvera un array como el siguiente donde nos manejaremos con el ID que otorgue, los campos que nos deje como `null` o vacios son completables por nosotros mediante el ARRAY
+
+```
+Array
+(
+    [id] => 480129164-wurI4cJbzluMXw
+    [email] => agustinalejandrofernandez@mail.com.ar
+    [first_name] => agustin
+    [last_name] => fernandez
+    [phone] => Array
+        (
+            [area_code] => 11
+            [number] => 23923157
+        )
+
+    [identification] => Array
+        (
+            [type] => DNI
+            [number] => 34684457
+        )
+
+    [address] => Array
+        (
+            [id] => 
+            [zip_code] => 
+            [street_name] => 
+            [street_number] => 
+        )
+
+    [date_registered] => 
+    [description] => 
+    [date_created] => 2019-10-15T11:53:02.840-04:00
+    [date_last_updated] => 
+    [metadata] => Array
+        (
+        )
+
+    [default_card] => 
+    [default_address] => 
+    [cards] => Array
+        (
+        )
+
+    [addresses] => Array
+        (
+        )
+
+    [live_mode] => 1
+)
+```
