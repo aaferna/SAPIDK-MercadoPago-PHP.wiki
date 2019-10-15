@@ -5,83 +5,74 @@ La opción de pago por QR resulta algo muy bueno para la interacción con el cli
 
 Uno puede crear QR's desde el panel de usuario pero no se le puede ubicar `external_id`, lo que nos hace que el QR pueda interactuar con nuestra integracion. Mas tarde, si uno se fija en el panel de Locales o Negocios les mostrara que los QR's creados quedaran pendientes para vincular a alguna sucursal.
 
-![qr](https://github.com/gusgeek/SAPIDK-MercadoPago/blob/master/Ejemplos/Imagenes/qr1.png?raw=true)
+![qr](https://raw.githubusercontent.com/gusgeek/SAPIDK-MercadoPago-PHP/1.0-deprecate/Ejemplos/Imagenes/qr1.png)
 
 Para que esto este organizado, recomindo que los QRs se edifiquen como "Cajas", ya que MP lo idéntica así y no como accesorios como lo es con Points
 
 Esto se logra de la siguiente forma
 
 ```
-<?php
+$dataArray = array(
 
-include('./library/core.php');
-
-	$dataArray = array(
-		'name' => $_REQUEST['nombreqr'], // Nombre del QR / Caja
-		'fixed_amount' => false, // Elegir si el cliente puede poner el precio  
-		'external_id' => $_REQUEST['external_id'], // ID por el cual va a identificarlo internamente, le recomendamos usar mt_rand(3,20000)
-	);
-
-	$response = post($qrlist, $array, $token);
-
-?>
+		"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+		"user_id" => "264334950",
+			"post" => array(
+				'qrNuevo' => true 
+				'data' => array(
+					'name' => "NombredeQR/Caja", 
+					'fixed_amount' => false, 
+					'external_id' => "idCaja", // ID por el cual va a identificarlo internamente, le recomendamos usar mt_rand(3,20000) 
+				),
+			),
+		);
 ```
 
 ### Activando un QR
 Enviamos la solicitud de pago al QR (Caja)
 
 ```
-<?php
 
-include('./library/core.php');
+$dataArray = array(
 
-
-// Valores que envio al ARRAY
-
-	$referenciainterna = "";
-	$titulodelaventa = "";
-	$preciodelaventa = "";
-
-// Valores que envio en URL
-
-	$user_id = "";
-	$referenciadelqr = ""; // external_id indicado cuando creaste el qr
-
-// Array Data con la informacion requerida para la Venta
-
-	$dataArray = array (
-	  // 'external_reference' => $referenciainterna,
-	  // 'notification_url' => "",
-	  'items' =>
-		array (
-		    0 =>
-		    array (
-		      'title' => $titulodelaventa,
-		      'currency_id' => 'ARS',
-		      'unit_price' => $preciodelaventa, 
-		      'quantity' => 1,
-		    ),
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+	"post" => array(
+		'qrPost' => true, 
+		'data' => array (
+		  // 'external_reference' => $referenciainterna,
+		  // 'notification_url' => "",
+		  'items' =>
+			array (
+			    0 =>
+			    array (
+			      'title' => "titulodelaventa",
+			      'currency_id' => 'ARS',
+			      'unit_price' => 123, 
+			      'quantity' => 1,
+			    ),
+			),
 		),
-	);
 
-// Funcion al QR
+		'external_id' => "erfc3", // id del qr
 
-	$response = post($qrPost.$user_id."/".$referenciadelqr, $dataArray, $token);
-
-?>
+	),
+);
 ```
 
 ### Listando QR's
 Obtenemos todos los QR's (Cajas, por sucursal o global) asociados a nuestra cuenta
 
 ```
-<?php
+$dataArray = array(
 
-include('./library/core.php');
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+	"get" => array(
+		'point' => true
 
-	$response = responsesimple($qrlist, $token);
+	),
 
-?>
+);
 ```
 
 ### Referencias
