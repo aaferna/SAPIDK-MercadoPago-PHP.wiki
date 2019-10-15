@@ -3,6 +3,10 @@ En esta pagina verán como fue avanzando cada versión Release y a que tener cue
 
 ## Versiones
 
+### [v2.0.2](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.0.2)
++ Correccion Menor en Funcion Delete
++ Ahora se puede borrar Clientes
+
 ### [v2.0.1](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.0.1)
 + Corrección menor en IPN Manager
 
