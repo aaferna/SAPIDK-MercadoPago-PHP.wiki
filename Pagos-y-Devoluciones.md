@@ -16,13 +16,16 @@ Cualquiera de los dos métodos son eficientes, simplemente hay que analizar cada
 ## ¿Como uso Payment?
 
 ```
-<?php 
+$dataArray = array(
 
-	include('./library/core.php');
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+	"get" => array(
+		'payment' => true,
+		'id' => '5313377580'
+	),
 
-	$response = responseid($payment, $_REQUEST['id'], $token);
-
-?>
+);
 ```
 
 Nos respondera un ``array`` escalable como cualquier otra consulta de este SDK, un ejemplo seria:
@@ -187,20 +190,18 @@ Las devoluciones funcionan de una forma sencilla, mediante una función POST la 
 Esta se ejecuta de la siguiente Forma
 
 ```
-<?php 
+$dataArray = array(
 
-	include('./library/core.php');
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
 
-	$payment_id= $_REQUEST['id'];
-
-	$dataArray = array(
-		'payment_id' => $payment_id
-	);
-
-
-	$response = post($payment."/".$payment_id."/refunds", $array, $token);
-
-?>
+	"post" => array(
+		'refunds' => true,
+		'data' = array ( 
+			"payment_id" => "5318681098",
+		),
+	),
+);
 ```
 
 Dándonos la siguiente Respuesta:
