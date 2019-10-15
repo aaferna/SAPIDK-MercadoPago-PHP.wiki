@@ -5,40 +5,44 @@ Es una forma mas de verificar y tener mas completo un perfil de usuarios. Si bie
 Este se puede ejecutar de la siguiente manera
 
 ```
-<?php
+$dataArray = array(
 
-	include('./library/core.php');
+"accessToken" => "APP_USR-1512413086135942-081220-8b0cb3af04c2567f7bb8d09779aefba5-264344950",
+"user_id" => "264344950",
+	"get" => array( 
+		'user' => true,
+		'id' => "264344950" 
+	),
 
-	$response = responseid($user, $_GET['id'], $token);
-
-?>
+);
 ```
 
 Este nos responderá un ``array`` de la siguiente forma
 ```
 Array
 (
-    [id] => 158823215
-    [nickname] => LOIM2014
-    [registration_date] => 2014-05-14T14:07:10.000-04:00
-    [country_id] => AR
+    [id] => 1
+    [nickname] => NICTRAFFICGENER1
+    [registration_date] => 2011-09-05T12:00:00.000-04:00
+    [country_id] => CL
     [address] => Array
         (
             [city] => 
-            [state] => AR-C
+            [state] => 
         )
 
     [user_type] => normal
     [tags] => Array
         (
             [0] => normal
-            [1] => user_info_verified
+            [1] => test_user
+            [2] => mshops
         )
 
     [logo] => 
-    [points] => 4
-    [site_id] => MLA
-    [permalink] => http://perfil.mercadolibre.com.ar/LOIM2014
+    [points] => 0
+    [site_id] => MLC
+    [permalink] => http://perfil.mercadolibre.cl/NICTRAFFICGENER1
     [seller_reputation] => Array
         (
             [level_id] => 
@@ -70,7 +74,7 @@ Array
 
     [status] => Array
         (
-            [site_status] => active
+            [site_status] => deactive
         )
 
 )
