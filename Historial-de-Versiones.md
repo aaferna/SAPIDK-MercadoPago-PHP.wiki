@@ -12,7 +12,6 @@ La nueva SDK esta pensada para ser mas optima y sencilla
 + Ahora es una única función 
 + Las consultas son a través de un ARRAY 
 + Ahora se puede Crear - Listar y Buscar Clientes
-+ Ahora se puede Crear y Buscar Tarjetas 
 
 <hr>
 
