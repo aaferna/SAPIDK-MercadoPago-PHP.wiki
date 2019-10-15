@@ -7,49 +7,49 @@ Una vez que los dispositivos los nombremos y los sincronicemos mediante Configur
 Obtenemos los Points sincronizados con nuestra cuenta
 
 ```
-<?php
+$dataArray = array(
 
-include('./library/core.php');
+		"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+	        "user_id" => "264334950",
+			"get" => array(
+				'point' => true
 
-	$response = responsesimple($devicesPoint, $token);
+			),
 
-?>
+		);
 ```
 ### Activando un Point
 
 Tanto como los QR's se activan mediante la función POST con un Array, lo primero es tener reconocido a que dispositivo vamos a realizarle la solicitud de pago. Una vez que este identificado, y ejecutemos la función, se iniciara la App de MercadoPago lista para pasar la tarjeta.
 
 ```
-<?php
+$dataArray = array(
 
-include('./library/core.php');
-
-	$int = (int)$_GET['amount']; // convierte valor string a numeric
-
-	$dataArray = array(
-		'device_name' => $_GET['device_name'], // Nombre del Dispositivo
-		'amount' => $int, // Valor a Cobrar
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+"post" => array(
+	'pointActive' =>  true,
+	'data' => array(
+		'device_name' => 'tabletSuarez', // Nombre del Dispositivo
+		'amount' => 123, // Valor a Cobrar
 		'description' => 'Pago Presencial', // Descripcion
-		'external_reference' => $_GET['nvi'], // REFERENCIA PARA IDENFICAR LA VENTA CUANDO IPN
+		'external_reference' => '1235', // REFERENCIA PARA IDENFICAR LA VENTA CUANDO IPN
 		'cc_type' => 'debit_card' // tipo de tarjeta, puede ser tambien credit_card
-	);
-
-
-	$response = post($pointActive, $dataArray, $token);
-
-
-?>
+	),
+),
+);
 ```
 ### Desactivar pago en Point
 
 Algo molesto de trabajar con SDK y Point es que el pago no se vence si es que no fue efectuado si quiera visto, como si pasa con QR. El dispositivo queda en estado BUSSY y nos toca cancelar la orden de pago.
 
 ```
-<?php
+$dataArray = array(
 
-include('./library/core.php');
-
-	$response = deletePoint($pointDelete, $_REQUEST['device_name'], $token);
-
-?>
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+	"delete" => array(
+		'point' =>  "tabletSuarez"
+	),
+);
 ```
