@@ -3,8 +3,16 @@ En esta pagina verán como fue avanzando cada versión Release y a que tener cue
 
 ## Versiones
 
+### [2.0.1](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.0.1)
++ Corrección menor en IPN Manager
+
 ### [v2.0.0](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.0.0)
 La nueva SDK esta pensada para ser mas optima y sencilla
+
++ Ahora es una única función 
++ Las consultas son a través de un ARRAY 
++ Ahora se puede Crear - Listar y Buscar Clientes
++ Ahora se puede Crear y Buscar Tarjetas 
 
 + Ahora es una única función 
 + Las consultas son a través de un ARRAY 
