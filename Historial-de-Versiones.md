@@ -3,6 +3,11 @@ En esta pagina verán como fue avanzando cada versión Release y a que tener cue
 
 ## Versiones
 
+### [v1.2.2](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/1.2.2)
++ Se agrega la documentación para esta version 1.x.x
+
+__Esta version se descontinuara para dar paso a la version 2.x.x donde se trabajara de una manera distinta__
+
 ### [v1.2.1](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/1.2.1)
 + Ahora se puede obtener respuestas __*400*__ si la consulta falla o le falta algún dato
 
