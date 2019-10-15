@@ -16,23 +16,4 @@ Necesitaremos el Access Token y el user_id para la utilización de la herramient
 
 _Una pista:_ El `user_id` son los ultimos numeros del Token
 
-
-La forma de empezar a trabajar es de la siguiente manera:
-
-```
-$dataArray = array(
-
-	"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
-	"user_id" => "264334950",
-		"get" => array( 
-			'user' => true,
-			'id' => "264334950" 
-		),
-
-);
-
-print_r(sapidk_mp($dataArray));
-```
-
-
 Continua con [¿Como lo hago funcionar?](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/%C2%BFComo-lo-hago-funcionar%3F)
