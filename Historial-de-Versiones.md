@@ -3,6 +3,11 @@ En esta pagina verán como fue avanzando cada versión Release y a que tener cue
 
 ## Versiones
 
+### [v.2.1.0](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.1.0)
++ Nueva Función
+  - Ahora se puede registrar la consulta que se realice en un archivo TXT, en modo developer, para tener registro de la consulta y poder desarrollar mas eficientemente. Mas información, en la [wiki](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Dev-Mode)
+
+
 ### [v2.0.3](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.0.3)
 + Corrección menor en la consulta de Usuario
 
