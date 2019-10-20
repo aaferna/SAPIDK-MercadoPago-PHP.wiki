@@ -11,4 +11,5 @@
 + [Usuarios](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Usuarios)
 + [Clientes](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Clientes)
 + [Dev Mode](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Dev-Mode)
++ [Tiendas](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Tiendas)
 + [Historial de Versiones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Historial-de-Versiones)
