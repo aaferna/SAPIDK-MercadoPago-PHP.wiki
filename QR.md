@@ -13,18 +13,17 @@ Esto se logra de la siguiente forma
 
 ```
 $dataArray = array(
-
-		"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
-		"user_id" => "264334950",
-			"post" => array(
-				'qrNuevo' => true 
-				'data' => array(
-					'name' => "NombredeQR/Caja", 
-					'fixed_amount' => false, 
-					'external_id' => "idCaja", // ID por el cual va a identificarlo internamente, le recomendamos usar mt_rand(3,20000) 
-				),
-			),
-		);
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+	"post" => array(
+		'qrNuevo' => true 
+		'data' => array(
+			'name' => "NombredeQR/Caja", 
+			'fixed_amount' => false, 
+			'external_id' => "idCaja", // ID por el cual va a identificarlo internamente, le recomendamos usar mt_rand(3,20000) 
+		),
+	),
+);
 ```
 
 ### Activando un QR
