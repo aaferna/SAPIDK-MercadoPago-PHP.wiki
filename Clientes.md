@@ -4,29 +4,28 @@ Mediante el SDK podremos crear una cartera de Clientes para luego asociarlos a p
 
 ```
 $dataArray = array(
-
-		"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
-	        "user_id" => "264334950",
-			"post" => array(
-				'customers' =>  array(
-					'create' => true
-				),
-				'data' => array(
-					"email" => "agustinalejandrofernandez@mail.com.ar",
-					"first_name" => "agustin",
-					"last_name" => "fernandez",
-					"phone" => array(
-						"area_code" => "11",
-						"number" => "23923157",
-					),
-
-					"identification"=> array(
-						"type" => "DNI",
-						"number" => "34684457",
-					),
-				),
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+    "user_id" => "264334950",
+	"post" => array(
+		'customers' =>  array(
+			'create' => true
+		),
+		'data' => array(
+			"email" => "agustinalejandrofernandez@mail.com.ar",
+			"first_name" => "agustin",
+			"last_name" => "fernandez",
+			"phone" => array(
+				"area_code" => "11",
+				"number" => "23923157",
 			),
-		);
+
+			"identification"=> array(
+				"type" => "DNI",
+				"number" => "34684457",
+			),
+		),
+	),
+);
 ```
 
 Luego, nos devolvera un array como el siguiente donde nos manejaremos con el ID que otorgue, los campos que nos deje como `null` o vacios son completables por nosotros mediante el ARRAY
