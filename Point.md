@@ -8,15 +8,13 @@ Obtenemos los Points sincronizados con nuestra cuenta
 
 ```
 $dataArray = array(
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+    "user_id" => "264334950",
+	"get" => array(
+		'point' => true
 
-		"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
-	        "user_id" => "264334950",
-			"get" => array(
-				'point' => true
-
-			),
-
-		);
+	),
+);
 ```
 ### Activando un Point
 
@@ -24,19 +22,18 @@ Tanto como los QR's se activan mediante la función POST con un Array, lo primer
 
 ```
 $dataArray = array(
-
 "accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
 "user_id" => "264334950",
-"post" => array(
-	'pointActive' =>  true,
-	'data' => array(
-		'device_name' => 'tabletSuarez', // Nombre del Dispositivo
-		'amount' => 123, // Valor a Cobrar
-		'description' => 'Pago Presencial', // Descripcion
-		'external_reference' => '1235', // REFERENCIA PARA IDENFICAR LA VENTA CUANDO IPN
-		'cc_type' => 'debit_card' // tipo de tarjeta, puede ser tambien credit_card
+	"post" => array(
+		'pointActive' =>  true,
+		'data' => array(
+			'device_name' => 'tabletSuarez', // Nombre del Dispositivo
+			'amount' => 123, // Valor a Cobrar
+			'description' => 'Pago Presencial', // Descripcion
+			'external_reference' => '1235', // REFERENCIA PARA IDENFICAR LA VENTA CUANDO IPN
+			'cc_type' => 'debit_card' // tipo de tarjeta, puede ser tambien credit_card
+		),
 	),
-),
 );
 ```
 ### Desactivar pago en Point
@@ -45,7 +42,6 @@ Algo molesto de trabajar con SDK y Point es que el pago no se vence si es que no
 
 ```
 $dataArray = array(
-
 "accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
 "user_id" => "264334950",
 	"delete" => array(
