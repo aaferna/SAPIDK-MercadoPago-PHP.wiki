@@ -12,7 +12,7 @@ $dataArray = array(
 	"get" => array( 
 		'user' => array(
 			"stores" => true,
-			"limit" => "1,
+			"limit" => "1",
 			"offset" => "0"				
 		),
 	),
