@@ -9,7 +9,7 @@ En esta pagina verán como fue avanzando cada versión Release y a que tener cue
   - Ahora se puede "Paginar" resultados desde el dataArray con [QR](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/QR), [Clientes](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Clientes) y [Tiendas](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Tiendas)
 
 + Correcciones y Mejoras
-  - Se corrige algunas funciones internas de core.php
+  - Se corrigen algunas funciones internas de core.php
  
 
 ***Algunos dataArray se han optimizado, asi que recomiendo que antes de actualizar a esta version, cotejen las consultas de Point, QR y Clientes***
