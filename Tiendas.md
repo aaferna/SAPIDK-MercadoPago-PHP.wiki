@@ -7,18 +7,16 @@ Para poder ver las Tiendas que tenemos creadas en nuestra cuenta, tendremos que 
 
 ```
 	$dataArray = array(
-
-	"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
-	"user_id" => "264334950",
-		"get" => array( 
-			'user' => array(
-				"stores" => true,
-				"limit" => "1,
-				"offset" => "0"				
-			),
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+	"get" => array( 
+		'user' => array(
+			"stores" => true,
+			"limit" => "1,
+			"offset" => "0"				
 		),
-
-	);
+	),
+);
 ```
 
 Mediante esta solicitud, estamos realizando la búsqueda de todas las tiendas asociadas a nuestro usuario, nos devuelve un array como este:
@@ -60,18 +58,16 @@ Array
 Mediante SAPIDK podremos obtener la información de una tienda realizando la búsqueda por su ID 
 
 ```
-	$dataArray = array(
-
-	"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
-	"user_id" => "264334950",
-		"get" => array( 
-			'user' => array(
-				"store" => true,
-				"id" => "30024321"	
-			),
+$dataArray = array(
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+	"get" => array( 
+		'user' => array(
+			"store" => true,
+			"id" => "30024321"	
 		),
-
-	);
+	),
+);
 ```
 
 Obteniendo una respuesta como la siguiente:
