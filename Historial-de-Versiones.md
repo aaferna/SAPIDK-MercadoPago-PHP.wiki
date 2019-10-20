@@ -3,6 +3,17 @@ En esta pagina verán como fue avanzando cada versión Release y a que tener cue
 
 ## Versiones
 
+### [v2.2.0](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.2.0)
++ Nuevas Funciones
+  - Ahora se puede consultar las Tiendas que esten asociadas a nuestra cuenta
+  - Ahora se puede "Paginar" resultados desde el dataArray con [QR](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/QR), [Clientes](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Clientes) y [Tiendas](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Tiendas)
+
++ Correcciones y Mejoras
+  - Se corrige algunas funciones internas de core.php
+ 
+
+***Algunos dataArray se han optimizado, asi que recomiendo que antes de actualizar a esta version, cotejen las consultas de Point, QR y Clientes***
+
 ### [v.2.1.0](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.1.0)
 + Nueva Función
   - Ahora se puede registrar la consulta que se realice en un archivo TXT, en modo developer, para tener registro de la consulta y poder desarrollar mas eficientemente. Mas información, en la [wiki](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Dev-Mode)
