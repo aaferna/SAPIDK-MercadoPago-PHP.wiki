@@ -8,7 +8,9 @@ $dataArray = array(
 		"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
 	        "user_id" => "264334950",
 			"post" => array(
-				'customers' =>  "create",
+				'customers' =>  array(
+					'create' => true
+				),
 				'data' => array(
 					"email" => "agustinalejandrofernandez@mail.com.ar",
 					"first_name" => "agustin",
