@@ -1,0 +1,105 @@
+Mediante esta función podremos ver y actualizar, (por ahora) las tiendas que tengamos asociadas a nuestra cuenta de Mercado Pago.
+
+### Consultar Tiendas
+Esta función, muy util para saber como viene configurada nuestra cuenta, nos puede brindar los datos necesarios para la asociación de los QR's por ejemplo.
+
+Para poder ver las Tiendas que tenemos creadas en nuestra cuenta, tendremos que ejecutar el siguiente ```$dataArray```
+
+```
+	$dataArray = array(
+
+	"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+	"user_id" => "264334950",
+		"get" => array( 
+			'user' => array(
+				"stores" => true,
+				"limit" => "1,
+				"offset" => "0"				
+			),
+		),
+
+	);
+```
+
+Mediante esta solicitud, estamos realizando la búsqueda de todas las tiendas asociadas a nuestro usuario, nos devuelve un array como este:
+
+```
+Array
+(
+    [paging] => Array
+        (
+            [total] => 2
+            [offset] => 0
+            [limit] => 1
+        )
+
+    [results] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 30024321
+                    [name] => Tienda Villa Lejos
+                    [date_creation] => 2019-05-15T22:32:21Z
+                    [location] => Array
+                        (
+                            [address_line] => Calle Falsa 4949, Villa Lejos, Buenos Aires
+                            [reference] => 
+                            [latitude] => -34.552104
+                            [longitude] => -58.558716
+                        )
+
+                )
+
+        )
+
+)
+```
+
+
+### Tienda por ID
+Mediante SAPIDK podremos obtener la información de una tienda realizando la búsqueda por su ID 
+
+```
+	$dataArray = array(
+
+	"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+	"user_id" => "264334950",
+		"get" => array( 
+			'user' => array(
+				"store" => true,
+				"id" => "30024321"	
+			),
+		),
+
+	);
+```
+
+Obteniendo una respuesta como la siguiente:
+
+```
+Array
+(
+    [id] => 30024321
+    [user_id] => 264334950
+    [description] => Tienda Villa Lejos
+    [date_creation] => 2019-05-16T02:32:21.339Z
+    [open_hours] => Lunes a sábado de 8 a 20 hs.
+    [status] => active
+    [tags] => Array
+        (
+            [0] => payment
+        )
+
+    [phone] => 
+    [location] => Array
+        (
+            [address_line] => Calle Falsa 4949, Villa Lejos, Buenos Aires
+            [other_info] => 
+            [latitude] => -34.552104
+            [longitude] => -58.558716
+            [id] => TUxBQ0DGevdGyYWxz
+            [type] => city
+        )
+
+)
+```
