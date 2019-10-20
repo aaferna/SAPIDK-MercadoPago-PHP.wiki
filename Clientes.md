@@ -85,16 +85,15 @@ Indicando el metodo informamos el ID a buscar y obtendremos el ARRAY anterior
 
 ```
 $dataArray = array(
-
-	"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
-	"user_id" => "264334950",
-		"get" => array(
-			'customers' =>  array(
-				"client" => true,
-			),
-			'id' => "116145032-LGoQXCOsd0NLF5",
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+	"get" => array(
+		'customers' =>  array(
+			"client" => true,
 		),
-	);
+	'id' => "116145032-LGoQXCOsd0NLF5",
+	),
+);
 ```
 
 ### Listar todos los Clientes
@@ -102,14 +101,16 @@ $dataArray = array(
 ```
 $dataArray = array(
 
-	"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
-	"user_id" => "264334950",
-		"get" => array(
-			'customers' =>  array(
-				'search' => true
-			),
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+	"get" => array(
+		'customers' =>  array(
+			'search' => true,
+			'limit' => "100",
+			'offset' => "0"
 		),
-	);
+	),
+);
 ```
 
 ### Eliminar Cliente
