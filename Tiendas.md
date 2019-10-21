@@ -96,3 +96,48 @@ Array
 
 )
 ```
+
+### Crear Tiendas
+Con el siguiente código podremos crear las sucursales, negocio, tiendas... Como prefieran llamarlo, mediante la API de Mercado Pago.
+Tengamos en cuenta que los días deben ser agregados según se nombre en ingles, detallando horarios de apertura y cierre, así como también obligatorio colocar `latitude` y `longitude`.
+```
+$dataArray = array(
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+	"post" => array(
+		'stores' => true,
+		'data' => array (
+		  'name' => 'Sucursal Instore',
+		  'business_hours' =>  array (
+		    'monday' => array (
+	      		0 =>  array (
+			        'open' => '08:00',
+			        'close' => '12:00',
+			      ),
+		      	1 =>  array (
+			        'open' => '14:00',
+			        'close' => '18:00',
+			      ),
+		    ),
+
+		    'tuesday' => array (
+		      	0 => array (
+			        'open' => '09:00',
+			        'close' => '18:00',
+			    ),
+		    ),
+		  ),
+		  'location' =>  array (
+		    'street_number' => '3039',
+		    'street_name' => 'Caseros',
+		    'city_name' => 'Belgrano',
+		    'state_name' => 'Capital Federal',
+		    'latitude' => -32.8897322,
+		    'longitude' => -68.8443275,
+		    'reference' => '3er Piso',
+		  ),
+		  'external_id' => '1234',
+		),
+	),
+);
+```
