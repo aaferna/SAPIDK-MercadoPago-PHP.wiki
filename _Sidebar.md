@@ -4,7 +4,7 @@
 + Funciones especiales
   - [Dev Mode](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Dev-Mode)
 + Medios de Pago
-   - [Cajas - QR](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Cajas---QR)
+   - [Cobros](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Cajas---QR)
    - [Hyper Link](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Hyper-Link)
    - [Point](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Point)
    - [Suscripciones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Suscripciones)
