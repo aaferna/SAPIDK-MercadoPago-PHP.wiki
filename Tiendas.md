@@ -158,3 +158,5 @@ $dataArray = array(
 	
 );
 ``` 
+
+Les respondera el ID de la Tienda y de Nuestro Usuario
