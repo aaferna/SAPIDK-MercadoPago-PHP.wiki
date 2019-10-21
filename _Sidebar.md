@@ -3,8 +3,8 @@
 + [¿Como lo hago funcionar?](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Como-lo-hago-funcionar)
 + Funciones especiales
   - [Dev Mode](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Dev-Mode)
-+ Medios de Pago
-   - [Cobros](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Cajas---QR)
++ Medios de Cobro
+   - [Cajas - QR](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Cajas---QR)
    - [Hyper Link](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Hyper-Link)
    - [Point](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Point)
    - [Suscripciones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Suscripciones)
