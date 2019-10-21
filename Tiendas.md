@@ -54,7 +54,7 @@ Array
 
 
 ### Tienda por ID
-Mediante SAPIDK podremos obtener la información de una tienda realizando la búsqueda por su ID 
+Mediante SAPIDK podremos obtener la información de una tienda realizando la búsqueda por su ID. Tenemos dos metodos, por MP (default y el correcto) o ML. Si usamos MP obtendremos menos información que por ML. Tan solo con indicar el metodo obtendrán la información que quieran.
 
 ```
 $dataArray = array(
