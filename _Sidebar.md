@@ -1,6 +1,8 @@
 ## Indice
 + [¿Como Empiezo?](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Como-Empiezo)
 + [¿Como lo hago funcionar?](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Como-lo-hago-funcionar)
++ Funciones especiales
+  - [Dev Mode](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Dev-Mode)
 + Medios de Pago
    - [Hyper Link](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Hyper-Link)
    - [Point](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Point)
@@ -10,8 +12,6 @@
 + [Pagos y Devoluciones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Pagos-y-Devoluciones)
 + [Usuarios](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Usuarios)
 + [Clientes](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Clientes)
-+ Funciones especiales
-  - [Dev Mode](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Dev-Mode)
 + [Tiendas](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Tiendas)
 + [Paginación de Resultados](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Paginaci%C3%B3n-de-Resultados)
 + [Historial de Versiones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Historial-de-Versiones)
