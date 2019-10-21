@@ -21,11 +21,13 @@ $dataArray = array(
 	),
 );
 ```
- Mas tarde, si uno se fija en el panel de Locales o Negocios les mostrara que los QR's creados quedaran pendientes para vincular a alguna sucursal.
+Mas tarde, si uno se fija en el panel de Locales o Negocios les mostrara que los QR's creados quedaran pendientes para vincular a alguna sucursal.
 
 ![qr](https://raw.githubusercontent.com/gusgeek/SAPIDK-MercadoPago-PHP/1.0-deprecate/Ejemplos/Imagenes/qr1.png)
 
-Para que esto este organizado, recomindo que los QRs se edifiquen como "Cajas", ya que MP lo idéntica así y no como accesorios como lo es con Points
+En la Actualización [v2.2.0](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.2.0), se agrega la posibilidad de obtener las [Tiendas](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Tiendas) de este modo podremos capturar el ID, si agregamos `store_id` con el ID que obtengamos en el `data` de $dataArray se vincularía automáticamente. 
+
+Para que esto este organizado, recomiendo que los QRs se edifiquen como "Cajas", ya que MP lo idéntica así y no como accesorios como lo es con Points
 
 
 ### Listando QR's
