@@ -1,4 +1,4 @@
-Mediante esta función podremos ver y actualizar, (por ahora) las tiendas que tengamos asociadas a nuestra cuenta de Mercado Pago.
+Mediante esta función podremos ver, crear y eliminar, (por ahora) las tiendas que tengamos asociadas a nuestra cuenta de Mercado Pago.
 
 ### Consultar Tiendas
 Esta función, muy util para saber como viene configurada nuestra cuenta, nos puede brindar los datos necesarios para la asociación de los QR's por ejemplo.
