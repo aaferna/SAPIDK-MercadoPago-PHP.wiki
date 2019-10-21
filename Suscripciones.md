@@ -34,3 +34,34 @@ Es desde aqui, que uno lo puede manejar con con el metodo `recurring_payment` pa
 Si uno analiza la respuesta del IPN sabra que puede obtener el pagador de esta suscripcion, entendiendo que todos los pagos con tarjetas tiene que ser a nombre del titular de la tarjeta, cuando recibamos el IPN recibimos quien lo pago y el External References, Suficientes para poder manegar los pagos recurrentes desde nuestro sistema, quiero decir, identificar al cliente, la suscripción y el estado del pago. 
 
 Pueden ver IPN Manager desde: [IPN Manager en Git](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/blob/master/library/ipn.php)
+
+
+### Actualizar un Plan
+
+Mediante la siguiente funcion uno puede realizar la actualizacion de un Plan. 
+
+#### Esta funcion, esta fallando del lado de Mercado Pago, la documento para tenerla completa
+
+```
+$dataArray = array(
+		"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+		"user_id" => "264334950",
+			"put" => array(
+				'preapproval_plan' => true,
+				'id' => 'ebf5eb4563413692d2ffb60c0033c8',
+				'data' => array (
+				  'back_url' => 'https://www.suscripcion.noexiste/',
+				  'reason' => 'reason',
+				  // 'status' => 'active', 
+				  'external_reference' => '1212',
+				  'auto_recurring' => array (
+						'frequency' => 30,
+						'frequency_type' => 'days',
+						'transaction_amount' => 10,
+						'currency_id' => 'ARS',
+					),
+				),
+			),
+		);
+``` 
+Al momento de actualizar los datos, únicamente uno corrige el dato que crea correcto y no repostea toda la información.
