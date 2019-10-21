@@ -65,3 +65,18 @@ $dataArray = array(
 		);
 ``` 
 Al momento de actualizar los datos, únicamente uno corrige el dato que crea correcto y no repostea toda la información.
+
+### Consultar un Plan
+
+Sabiendo el ID del plan, podremos consultar el mismo para retomar sus datos, esto se ejecuta de la siguiente forma:
+
+```
+$dataArray = array(
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+	"get" => array( 
+		'preapproval_plan' => true,
+		'id' => "ebf5eb9222e7413692d2ffb60c0033c8" 
+	),
+);
+```
