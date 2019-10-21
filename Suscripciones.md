@@ -33,4 +33,24 @@ Es desde aqui, que uno lo puede manejar con con el metodo `recurring_payment` pa
 
 Si uno analiza la respuesta del IPN sabra que puede obtener el pagador de esta suscripcion, entendiendo que todos los pagos con tarjetas tiene que ser a nombre del titular de la tarjeta, cuando recibamos el IPN recibimos quien lo pago y el External References, Suficientes para poder manegar los pagos recurrentes desde nuestro sistema, quiero decir, identificar al cliente, la suscripción y el estado del pago. 
 
-Pueden ver IPN Manager desde: [IPN Manager en Git](https://github.com/gusgeek/SAPIDK-MercadoPago/blob/master/Ejemplos/IPN%20Manager/ipnManager.php)
+Pueden ver IPN Manager desde: [IPN Manager en Git](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/blob/master/library/ipn.php)
+
+### Listar todos los Planes
+
+Con este metodo, podremos listar todos los planes que tenemos creados tanto por Panel de Mercado Pago como por medio de SAPIDK.
+
+Podemos realizarlo, de esta forma:
+
+```
+$dataArray = array(
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+	"get" => array(
+		'search' => array(
+			"preapproval" => true,
+			"limit" => "30",
+			"offset" => "0"
+		),
+	),
+);
+```
