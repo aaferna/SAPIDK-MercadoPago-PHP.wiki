@@ -25,3 +25,36 @@ $dataArray = array(
 
 );
 ```
+## ¿Como lo uso? 
+
+### limit 
+
+Delimita la cantidad de resultados que disponemos en la consulta, para esto nos sirve que tan lento nos puede realizar la consulta, por ejemplo. 
+
+### offset 
+
+Nos permite mover en la "altura" del resultado, si listamos 1200 resultados y queremos el 1199 en offset colocamos 1199 para listar únicamente ese resultado.  
+
+El ejemplo sería el siguiente :
+
+```
+$dataArray = array(
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+	"developer" => array( 
+		'log' => array(
+			"registro" => true,
+			"directorio" => ""
+		),
+	),
+
+	"get" => array(
+		'qr' => array(
+			"list" => true,
+			"limit" => "1200",
+			"offset" => "1199"
+		),
+	),
+
+);
+```
