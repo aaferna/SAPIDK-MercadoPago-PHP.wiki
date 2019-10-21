@@ -9,11 +9,13 @@ Desde IPN inicialmente uno puede recibir la información acerca de un nuevo pago
  * Pagador 
  * Comprador 
 
-Sin embargo mediante Payment uno recibe el total de la información de la transacción realizada tal vez un poco mas ordenada o clara, pero la única diferencia que encontré en Payment es que nos responde cuanto nos queda de la venta, datos exactos son ``net_received_amount``(Neto recibido) y ``installment_amount`` | ``total_paid_amount`` (Total de la Transaccion)
+Sin embargo mediante Payment uno puede ver el total de la información de la transacción realizada ya que es como si estuviéramos consultando desde nuestro Panel de Mercado Pago, nos es util desde el lado de desarrollo porque nos responde cuanto nos queda de la venta, datos exactos son ``net_received_amount`` (Neto recibido) y ``installment_amount`` | ``total_paid_amount`` (Total de la Transacción).
 
-Cualquiera de los dos métodos son eficientes, simplemente hay que analizar cada respuesta para ver que es lo que nos sirve. 
+también podremos consultar compras, por ejemplo que realizamos por medio de nuestra cuenta.
+
 
 ## ¿Como uso Payment?
+Por medio de este, vamos a consultar un pago puntual. Teniendo el ID de la transacción es suficiente.
 
 ```
 $dataArray = array(
