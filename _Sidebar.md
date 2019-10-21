@@ -9,7 +9,7 @@
    - [QR](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/QR)
    - [Suscripciones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Suscripciones)
 + [Instant Pay Notification](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/IPN)
-+ [Pagos y Devoluciones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Pagos-y-Devoluciones)
++ [Compras, Ventas y Devoluciones](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Compras,-Ventas-y-Devoluciones)
 + [Usuarios](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Usuarios)
 + [Clientes](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Clientes)
 + [Tiendas](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Tiendas)
