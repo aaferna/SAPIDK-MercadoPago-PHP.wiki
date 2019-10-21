@@ -1,10 +1,11 @@
 
-Para poder usar Mercado Pago Point es obligatorio que nos activen la posibilidad de sincronizar los dispositivos donde lo usaremos con MercadoPago, para esto hay que comunicarse con soporte mediante Ayuda.
+Para poder usar Mercado Pago Point es obligatorio que nos activen la posibilidad de sincronizar los dispositivos que usaremos junto con la aplicación de Mercado Pago y los Dispositivos Point, para esto hay que comunicarse con soporte mediante Ayuda de Developers.
 
-Una vez que los dispositivos los nombremos y los sincronicemos mediante Configuración de la App de Mercado Pago, solo queda enlistarlos.
+Una vez que los dispositivos los nombremos y los sincronicemos mediante la sección de Configuración de la App de Mercado Pago, solo queda enlistarlos.
 
 ### Listar Point's
-Obtenemos los Points sincronizados con nuestra cuenta
+
+Podemos obtenemos los Points sincronizados con nuestra cuenta de la siguiente manera
 
 ```
 $dataArray = array(
@@ -18,7 +19,7 @@ $dataArray = array(
 ```
 ### Activando un Point
 
-Tanto como los QR's se activan mediante la función POST con un Array, lo primero es tener reconocido a que dispositivo vamos a realizarle la solicitud de pago. Una vez que este identificado, y ejecutemos la función, se iniciara la App de MercadoPago lista para pasar la tarjeta.
+Los dispositivos se activan mediante la función POST, lo primero es tener reconocido a que dispositivo vamos a realizarle la solicitud de pago. Una vez que este identificado, y ejecutemos la función, se iniciara la App de MercadoPago lista para pasar la tarjeta.
 
 ```
 $dataArray = array(
@@ -35,10 +36,11 @@ $dataArray = array(
 		),
 	),
 );
+
 ```
 ### Desactivar pago en Point
 
-Algo molesto de trabajar con SDK y Point es que el pago no se vence si es que no fue efectuado si quiera visto, como si pasa con QR. El dispositivo queda en estado BUSSY y nos toca cancelar la orden de pago.
+Si no realizamos la desactivación de un cobro, en un dispositivo POINT luego de mandar un cobro, el dispositivo queda en estado **BUSSY**, por lo cual el mismo queda impedido ya que *hay un pago pendiente de cobro*, en el hipotético caso de que este se halla ignorado o fallo internamente se puede desactivar y pasar a disponible de la siguiente manera: 
 
 ```
 $dataArray = array(
