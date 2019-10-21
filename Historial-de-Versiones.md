@@ -2,6 +2,15 @@ En esta pagina verán como fue avanzando cada versión Release y a que tener cue
 
 
 ## Versiones
+### [v2.2.1](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.2.1)
++ Novedad
+  - Ahora se pude listar todos los movimientos de Compras - Ventas de la cuenta propietaria mas info en [wiki](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Compras,-Ventas-y-Devoluciones)
+
++ Correcciones
+  - Se corrigen algunas funciones internas de core.php
+
+
+***Algunos dataArray que realicen listados se han optimizado, asi que recomiendo que antes de actualizar a esta version, revisen  las consultas de Tiendas, QR y Clientes que soliciten listado de la misma***
 
 ### [v2.2.0](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.2.0)
 + Nuevas Funciones
