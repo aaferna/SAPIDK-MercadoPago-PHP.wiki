@@ -6,14 +6,13 @@ Esta función, muy util para saber como viene configurada nuestra cuenta, nos pu
 Para poder ver las Tiendas que tenemos creadas en nuestra cuenta, tendremos que ejecutar el siguiente ```$dataArray```
 
 ```
-$dataArray = array(
 "accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
 "user_id" => "264334950",
-	"get" => array( 
-		'user' => array(
+	"get" => array(
+		'search' => array(
 			"stores" => true,
-			"limit" => "1",
-			"offset" => "0"				
+			"limit" => "30",
+			"offset" => "0"
 		),
 	),
 );
