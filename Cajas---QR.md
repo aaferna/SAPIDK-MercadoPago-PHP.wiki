@@ -1,5 +1,4 @@
-
-La opción de pago por QR, es en realidad "Cajas", donde podremos acentuar los pagos de POINT y QR, resulta algo muy bueno para la interacción con el cliente y los pagos digitales ya que de esa manera tendremos dividido y controlados los cobros por cada una de ellas, siendo tambien un filtro de busqueda.
+Cajas, hace referencia a la unificacion de cobros por lo que literalmente resulta ser una "Caja por Tienda". La opción de pago por QR, es en realidad "Cajas". Es desde aqui, donde podremos acentuar los pagos de POINT y QR esa manera tendremos dividido y controlados los cobros por cada una de ellas, siendo tambien un filtro de busqueda.
 
 ### Crear una nueva Caja / QR
 
