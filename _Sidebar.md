@@ -4,9 +4,9 @@
 + Funciones especiales
   - [Dev Mode](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Dev-Mode)
 + Medios de Pago
+   - [Cajas - QR](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Cajas---QR)
    - [Hyper Link](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Hyper-Link)
    - [Point](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Point)
-   - [QR](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/QR)
    - [Suscripciones](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/Suscripciones)
 + [Instant Pay Notification](https://github.com/gusgeek/SAPIDK-MercadoPago/wiki/IPN)
 + [Compras, Ventas y Devoluciones](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Compras,-Ventas-y-Devoluciones)
