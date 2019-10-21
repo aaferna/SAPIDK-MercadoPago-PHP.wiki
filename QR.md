@@ -35,25 +35,15 @@ Obtenemos todos los QR's (Cajas, por sucursal o global) asociados a nuestra cuen
 
 ```
 $dataArray = array(
-
 "accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
 "user_id" => "264334950",
-
-	"developer" => array( 
-		'log' => array(
-			"registro" => true,
-			"directorio" => ""
-		),
-	),
-
 	"get" => array(
-		'qr' => array(
-			"list" => true,
-			"limit" => "12",
+		'search' => array(
+			"qr" => true,
+			"limit" => "30",
 			"offset" => "0"
 		),
 	),
-
 );
 ```
 
