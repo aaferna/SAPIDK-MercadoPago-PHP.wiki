@@ -51,6 +51,8 @@ $dataArray = array(
 ### Activando un QR
 Enviar la solicitud de pago, es sencillo, primero tenemos que tener identificado cual QR necesitamos utilizar. luego de eso, indicar el monto y el nombre de el/los artículos.
 
+***Por defecto, la orden del QR expira a los 10 minutos de ser creada o automáticamente al ser cerrada.***
+
 ```
 
 $dataArray = array(
@@ -79,7 +81,18 @@ $dataArray = array(
 	),
 );
 ```
+### Eliminar una Orden de Pago
+Mediante el siguiente, se puede anular un cobro a un QR. El mismo ***no respondera ningun valor***
 
+```
+$dataArray = array(
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+	"delete" => array(
+		'qr' =>  "6007"
+	),
+);
+```
 ### Referencias
 
 #### fixed_amount
