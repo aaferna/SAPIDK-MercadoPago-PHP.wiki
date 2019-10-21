@@ -3,13 +3,9 @@ La opción de pago por QR resulta algo muy bueno para la interacción con el cli
 
 ### Crear uno nuevo
 
-Uno puede crear QR's desde el panel de usuario pero no se le puede ubicar `external_id`, lo que nos hace que el QR pueda interactuar con nuestra integracion. Mas tarde, si uno se fija en el panel de Locales o Negocios les mostrara que los QR's creados quedaran pendientes para vincular a alguna sucursal.
+Uno puede crear QR's desde el panel de usuario de Mercado Libre, pero no se le puede indicar un `external_id`, lo que nos hace que el QR pueda interactuar con nuestra integración.
 
-![qr](https://raw.githubusercontent.com/gusgeek/SAPIDK-MercadoPago-PHP/1.0-deprecate/Ejemplos/Imagenes/qr1.png)
-
-Para que esto este organizado, recomindo que los QRs se edifiquen como "Cajas", ya que MP lo idéntica así y no como accesorios como lo es con Points
-
-Esto se logra de la siguiente forma
+Ahora, si uno lo desea esto se logra de la siguiente forma:
 
 ```
 $dataArray = array(
@@ -25,9 +21,43 @@ $dataArray = array(
 	),
 );
 ```
+ Mas tarde, si uno se fija en el panel de Locales o Negocios les mostrara que los QR's creados quedaran pendientes para vincular a alguna sucursal.
+
+![qr](https://raw.githubusercontent.com/gusgeek/SAPIDK-MercadoPago-PHP/1.0-deprecate/Ejemplos/Imagenes/qr1.png)
+
+Para que esto este organizado, recomindo que los QRs se edifiquen como "Cajas", ya que MP lo idéntica así y no como accesorios como lo es con Points
+
+
+### Listando QR's
+Obtenemos todos los QR's (Cajas, por sucursal o global) asociados a nuestra cuenta
+
+```
+$dataArray = array(
+
+"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
+"user_id" => "264334950",
+
+	"developer" => array( 
+		'log' => array(
+			"registro" => true,
+			"directorio" => ""
+		),
+	),
+
+	"get" => array(
+		'qr' => array(
+			"list" => true,
+			"limit" => "12",
+			"offset" => "0"
+		),
+	),
+
+);
+```
+
 
 ### Activando un QR
-Enviamos la solicitud de pago al QR (Caja)
+Enviar la solicitud de pago, es sencillo, primero tenemos que tener identificado cual QR necesitamos utilizar. luego de eso, indicar el monto y el nombre de el/los artículos.
 
 ```
 
@@ -55,33 +85,6 @@ $dataArray = array(
 		'external_id' => "erfc3", // id del qr
 
 	),
-);
-```
-
-### Listando QR's
-Obtenemos todos los QR's (Cajas, por sucursal o global) asociados a nuestra cuenta
-
-```
-$dataArray = array(
-
-"accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
-"user_id" => "264334950",
-
-	"developer" => array( 
-		'log' => array(
-			"registro" => true,
-			"directorio" => ""
-		),
-	),
-
-	"get" => array(
-		'qr' => array(
-			"list" => true,
-			"limit" => "12",
-			"offset" => "0"
-		),
-	),
-
 );
 ```
 
