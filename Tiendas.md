@@ -60,11 +60,9 @@ Mediante SAPIDK podremos obtener la información de una tienda realizando la bú
 $dataArray = array(
 "accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
 "user_id" => "264334950",
-	"get" => array( 
-		'user' => array(
-			"store" => true,
-			"id" => "30024321"	
-		),
+	"get" => array(
+		'store' => "30349325",
+		'method' => "mp" // o ml
 	),
 );
 ```
