@@ -1,11 +1,13 @@
 
-La opción de pago por QR resulta algo muy bueno para la interacción con el cliente y los pagos digitales, la experiencia resulta practica y segura.
+La opción de pago por QR, es en realidad "Cajas", donde podremos acentuar los pagos de POINT y QR, resulta algo muy bueno para la interacción con el cliente y los pagos digitales ya que de esa manera tendremos dividido y controlados los cobros por cada una de ellas, siendo tambien un filtro de busqueda.
 
-### Crear uno nuevo
+### Crear una nueva Caja / QR
 
-Uno puede crear QR's desde el panel de usuario de Mercado Libre, pero no se le puede indicar un `external_id`, lo que nos hace que el QR pueda interactuar con nuestra integración.
+Al Crear una nueva Caja, se le tiene que indicar una Tienda de referencia a la que va a estar vinculado. Por ahora es algo omitible, pero lo correcto es asignárselo de entrada. Para esto, pueden ver la sección de [Tiendas en la Wiki](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Tiendas) para más información. 
 
-Ahora, si uno lo desea esto se logra de la siguiente forma:
+Para que esto este organizado, recomiendo que los QRs se edifiquen como "Caja X" donde X puede ser el Nombre que le quieran indicar o un número, ya que MP lo idéntica así y no como accesorios como lo es con Points. 
+
+Al crear una caja, se creara un QR cual sera vinculado, (o no, como mencione anteriormente), a una tienda; Esto se logra de la siguiente forma:
 
 ```
 $dataArray = array(
@@ -16,18 +18,17 @@ $dataArray = array(
 		'data' => array(
 			'name' => "NombredeQR/Caja", 
 			'fixed_amount' => false, 
+			'store_id' => "idstore", // omitible si no lo tienen, solo borrar la linea 
 			'external_id' => "idCaja", // ID por el cual va a identificarlo internamente, le recomendamos usar mt_rand(3,20000) 
 		),
 	),
 );
 ```
-Mas tarde, si uno se fija en el panel de Locales o Negocios les mostrara que los QR's creados quedaran pendientes para vincular a alguna sucursal.
+Mas tarde, si uno se fija en el panel de Locales o Negocios les mostrara que las Cajas creadas quedaran pendientes para vincular a alguna sucursal, si es que no se especifico `store_id`
 
 ![qr](https://raw.githubusercontent.com/gusgeek/SAPIDK-MercadoPago-PHP/1.0-deprecate/Ejemplos/Imagenes/qr1.png)
 
-En la Actualización [v2.2.0](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.2.0), se agrega la posibilidad de obtener las [Tiendas](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Tiendas) de este modo podremos capturar el ID, si agregamos `store_id` con el ID que obtengamos en el `data` de $dataArray se vincularía automáticamente. 
 
-Para que esto este organizado, recomiendo que los QRs se edifiquen como "Cajas", ya que MP lo idéntica así y no como accesorios como lo es con Points
 
 
 ### Listando QR's
