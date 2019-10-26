@@ -1,6 +1,6 @@
-Esta funcione, están pensadas para crear Atajos.
+Esta funcione, están pensadas para ejecutar multiples consultas de una sola vez.
 
-En el `dataArray`, enumeraremos la cantidad de consultas a ejecutar en el orden que se desee. De esta forma, podremos optimizar consultas / resultados.
+Para esto, en el `dataArray`, enumeraremos la cantidad de consultas a ejecutar en el orden que se desee. De esta forma, podremos optimizar consultas / resultados.
 
 En el array declaramos, en ves de una acción básica como es Delete, GET, PUT o POST, la función `forWhile` donde podremos, ejecutar acciones básicas en un orden "cronologico" 
 
@@ -16,13 +16,6 @@ En el siguiente array, verán que se solicita el `delete` del Point tabletSuarez
 $dataArray = array(
 "accessToken" => "APP_USR-1864213086135942-012340-8b0cb3af04c2567f7bb8d09779aefba5-264334950",
 "user_id" => "264334950",
-"developer" => array(  
-    'log' => array( 
-        "registro" => true, 
-        "directorio" => "../" 
-    ), 
-), 
-
 'forWhile' => array(
 
 	0 => array(
