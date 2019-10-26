@@ -1,9 +1,11 @@
 Estas funciones, están pensadas para ser ATAJOS. Actualmente solo funciona en POIN Post.
 
-## ¿Como funcionan?
+
+## Con Point
+### ¿Como funcionan?
 En el array, nosotros declaramos DOS acciones (Delete y POST) donde podremos, según la devolución el DELETE ejecutar el POST. Un ejemplo practico, es que veces queda el pago "trabado", (comúnmente en Point), y si se ejecuta un POST da error ya que el dispositivo queda en BUSSY hasta terminar el cobro. Este estado **no vence** como en QR.
 
-## ¿Como lo Ejecuto?
+### ¿Como lo Ejecuto?
 
 En el siguiente array, verán que se solicita el `delete` del Point tabletSuarez y a continuación el `post` a ese dispositivo. 
 
