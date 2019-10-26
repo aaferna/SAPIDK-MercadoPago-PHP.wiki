@@ -2,6 +2,21 @@ En esta pagina verán como fue avanzando cada versión Release y a que tener cue
 
 
 ## Versiones
+### [v2.3.0](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.3.0)
++ Nueva Función
+  - Ahora se puede actualizar y consultar planes de suscripción
+
+***La actualización de suscripción falla del lado de mercado pago, esta documentada en la Wiki pero advierto de tal motivo***
+### [v2.2.2](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.2.2)
++ Correcciones
+	- Se corrige API de donde se obtiene Tiendas
+	- Se mejora la consulta de Tiendas ya que generaba un problema junto con la consulta de usuario
+
++ Novedades
+	- Se agrega la posiblidad de consultar una Tienda mediante su ID, por medio de la API de Mercado Libre o Mercado Pago
+	- Ahora se puede crear y eliminar Tiendas desde SAPIDK
+	- Ahora se puede Eliminar una orden de pago al QR indicado
+
 ### [v2.2.1](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.2.1)
 + Novedad
   - Ahora se pude listar todos los movimientos de Compras - Ventas de la cuenta propietaria mas info en [wiki](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Compras,-Ventas-y-Devoluciones)
