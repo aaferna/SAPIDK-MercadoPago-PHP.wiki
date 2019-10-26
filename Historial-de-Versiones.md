@@ -9,7 +9,7 @@ En esta pagina verán como fue avanzando cada versión Release y a que tener cue
   - Función forWhile
 	Las consultas forWhile están pensadas para los casos donde requerimos multiples consultas, en ves de ejecutar varias veces `sapidk_mp` con una sola vez y bien declarado en el `dataArray` sera suficiente. Mas info en [Wiki](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Funciones-forWhile).
 
-  - Consultas Arraigadas: Ahora se podrán ejecutar multiples consultas en una misma solicitud. Estas responderán según el metodo ejecutado. En el siguiente ejemplo ejecutamos un GET. Mas info en [Wiki](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Manipulaci%C3%B3n-de-Respuestas)
+  - Consultas Arraigadas: Ahora la respuesta que se retorne de la función, sera segun lo que se halla ejecutado. En el siguiente ejemplo ejecutamos un GET. Mas info en [Wiki](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Manipulaci%C3%B3n-de-Respuestas)
 
 ```
 	Array
