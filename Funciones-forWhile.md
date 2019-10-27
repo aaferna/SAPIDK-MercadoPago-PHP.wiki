@@ -40,6 +40,6 @@ $dataArray = array(
 );
 ```
 
-Según corresponda podes obtener la respuesta de cada consulta, en caso del `DELETE` seria `$response['forWhile'][0]['status']` o  en el `POST` es `$response['forWhile'][1]['post']['status']` para este ejemplo.
+Según corresponda podes obtener la respuesta de cada consulta, en caso del `DELETE` seria `$response['forWhile'][0]['status']` o  en el `POST` es `$response['forWhile'][1]['status']` para este ejemplo.
 
 Este metodo, es combinable con cualquier función disponible en SAPIDK-MP, la única obligación es enumerar de 0 a la cantidad de consultas a gusto. 
