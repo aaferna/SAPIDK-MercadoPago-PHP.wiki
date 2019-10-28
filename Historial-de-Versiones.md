@@ -2,6 +2,11 @@ En esta pagina verán como fue avanzando cada versión Release y a que tener cue
 
 
 ## Versiones
+### [v2.4.1](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.4.1)
++ Fix
+  - Se corrige la toma de datos de la función `sapidk_mp` en IPN a la nueva metodologia de respuestas
+  - Se el faltante de la variable `reason` para la detección de suscripciones.
+
 ### [v2.4.0](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/2.4.0)
 #### ATENCION: Esta version cambia el metodo en que se devuelve las llamadas a beneficio de un mejor manejo de las respuestas.
 
