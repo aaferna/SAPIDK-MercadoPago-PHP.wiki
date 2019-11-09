@@ -2,7 +2,7 @@ Cajas, hace referencia a la unificacion de cobros por lo que literalmente result
 
 ### Crear una nueva Caja / QR
 
-Al Crear una nueva Caja, se le tiene que indicar una Tienda de referencia a la que va a estar vinculado. Por ahora es algo omitible, pero lo correcto es asignárselo de entrada. Para esto, pueden ver la sección de [Tiendas en la Wiki](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Tiendas) para más información. 
+Al Crear una nueva Caja, se le tiene que indicar una Tienda de referencia a la que va a estar vinculado. Por ahora es algo omitible, pero lo correcto es asignárselo de entrada. Para esto, pueden ver la sección de [Tiendas en la Wiki](https://github.com/cheprogramadora/SAPIDK-MercadoPago-PHP/wiki/Tiendas) para más información. 
 
 Para que esto este organizado, recomiendo que los QRs se edifiquen como "Caja X" donde X puede ser el Nombre que le quieran indicar o un número, ya que MP lo idéntica así y no como accesorios como lo es con Points. 
 
@@ -98,5 +98,3 @@ $dataArray = array(
 #### fixed_amount
 
 `fixed_amount` está pensado para tener dos métodos de venta o de aplicación 100% distintos, si el valor queda en *__true__* logras que únicamente vos indiques que tiene que pagar el cliente en cualquier momento del escenario y me refiero a escenario ya que Mercado Pago, una vez que escaneas el QR, te menciona "Indícale al vendedor que ya escaneaste el QR", sea antes o después de ese mensaje, el QR esperara que vos ingreses el pago por *__POST__* y si es *__false__* el cliente o vos podrán ingresar el valor a cobrar, la diferencia es que si el cliente pone el precio no tendrás "external_reference", pero si lo mandas por la funcion si, por lo que de esa forma tendrá el retorno y el estado del pago. 
-
-Ref: [issue #1](https://github.com/gusgeek/SAPIDK-MercadoPago/issues/1)
