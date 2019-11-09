@@ -6,7 +6,7 @@ Puedes obtener este paquete simplemente descargarlo de las [Releases](https://gi
 
 ## Versiones Deprecate
 ### [v1.0](https://github.com/cheprogramadora/SAPIDK-MercadoPago-PHP/tree/1.0-deprecate)
-Queda deprecate debito a la metodologia de uso. Se puede [descargar y usar](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/releases/tag/1.2.2) siguiendo [la documentacion](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/blob/1.0-deprecate/documentation.html) agradada, no la WIKI ya que vincula a la version 2.0.
+Queda deprecate debito a la metodologia de uso. Se puede [descargar y usar](https://github.com/cheprogramadora/SAPIDK-MercadoPago-PHP/releases/tag/1.2.2) siguiendo [la documentacion](https://github.com/cheprogramadora/SAPIDK-MercadoPago-PHP/blob/1.0-deprecate/documentation.html) agradada, no la WIKI ya que vincula a la version 2.0.
 ## Aclaraciones
 
 1. En los Ejemplos [Creando un nuevo Link](https://github.com/cheprogramadora/SAPIDK-MercadoPago/wiki/Hyper-Link#crear-uno-nuevo-link) y [Activando un QR](https://github.com/cheprogramadora/SAPIDK-MercadoPago/wiki/QR#activando-un-qr), el array items puede tener mas de un elemento, solo quedaría buclearlo de alguna forma según cada proyecto. Además, si se agrega un valor en quantity mayor a 1, MercadoPago multiplicara el valor de unit_price por quantity.
