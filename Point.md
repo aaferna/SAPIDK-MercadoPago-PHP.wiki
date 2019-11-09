@@ -52,4 +52,4 @@ $dataArray = array(
 );
 ```
 
-Para una mejor integracion, recomiendo ver [Funciones IF - Point](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Funciones-IF#con-point)
+Para una mejor integracion, recomiendo ver [Funcion forWhile](https://github.com/cheprogramadora/SAPIDK-MercadoPago-PHP/wiki/Funciones-forWhile)
