@@ -33,7 +33,7 @@ Es desde aqui, que uno lo puede manejar con con el metodo `recurring_payment` pa
 
 Si uno analiza la respuesta del IPN sabra que puede obtener el pagador de esta suscripcion, entendiendo que todos los pagos con tarjetas tiene que ser a nombre del titular de la tarjeta, cuando recibamos el IPN recibimos quien lo pago y el External References, Suficientes para poder manegar los pagos recurrentes desde nuestro sistema, quiero decir, identificar al cliente, la suscripción y el estado del pago. 
 
-Pueden ver IPN Manager desde: [IPN Manager en Git](https://github.com/cheprogramaodra/SAPIDK-MercadoPago-PHP/blob/master/library/ipn.php)
+Pueden ver IPN Manager desde: [IPN Manager en Git](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/blob/master/library/ipn.php)
 
 
 ### Actualizar un Plan
