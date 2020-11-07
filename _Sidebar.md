@@ -3,6 +3,7 @@
 + [¿Cómo lo hago funcionar?](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Como-lo-hago-funcionar)
 + [Cajas y QR's](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Cajas-y-QR's)
 + [IPN](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/IPN)
++ [Pagos, Devoluciones y Listado](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Pagos,-Devoluciones-y-Listado)
 + Medios de Cobro
    + [Hyper Link](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Hyper-Links)
    + [QR](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Cobrar-con-QR)
