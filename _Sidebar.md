@@ -10,5 +10,6 @@
    + [Hyper Link](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Hyper-Links)
    + [QR](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Cobrar-con-QR)
    + [Point](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Point)
+   + [Suscripciones](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Suscripciones)
 
 
