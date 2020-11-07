@@ -10,6 +10,7 @@
 + [Obtener Moneda Vigente](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Obtener-Moneda-Vigente)
 + [Obtener Categorías Vigente](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Obtener-Categor%C3%ADas-Vigentes)
 + [Tipo de Documentos Personal](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Tipos-de-Documentos-Personal)
++ [Métodos de Pago Vigente](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/M%C3%A9todos-de-Pago-Vigentes)
 + Medios de Cobro
    + [Hyper Link](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Hyper-Links)
    + [QR](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Cobrar-con-QR)
