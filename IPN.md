@@ -83,3 +83,6 @@ Cuando se ejecuta un cobro de Suscripcion, este es el item que recibiremos para 
 ## Metodo de Pago
 
 Utilizando la Identificacion `payment_type` y `payment_method_id` sabremos si un pago fue en Efectivo, Dinero en cuenta o Transferencia o con Tarjeta de Credito / Debito
+
+
+Recomendamos ver el Ejemplo de [IPN](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/blob/master/ipn.php)
