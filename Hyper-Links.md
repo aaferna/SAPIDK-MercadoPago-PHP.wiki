@@ -21,11 +21,11 @@ En el siguiente ejemplo verán como crear un Link de manera correcta, sencillo y
 		'items' => array (
 			0 => array (
 					'id' => '', // identificador del articulo
-					'currency_id' => 'ARS', // Podrán Obtener las Monedas invocando SAPIDK_MP\Action::Currencies(TOKEN);
+					'currency_id' => 'ARS', // Podrán Obtener las Monedas invocando SAPIDK_MP\Action::Currencies();
 					'title' => 'Articulo de Ejemplo',
 					'picture_url' => '', // HTTP a foto
 					'description' => '', // descripcion si corresponde
-					'category_id' => 'services', // Podrán Obtener las categorías invocando SAPIDK_MP\Action::Categories(TOKEN);
+					'category_id' => 'services', // Podrán Obtener las categorías invocando SAPIDK_MP\Action::Categories();
 					'quantity' => 1,
 					'unit_price' => 150,
 				),
