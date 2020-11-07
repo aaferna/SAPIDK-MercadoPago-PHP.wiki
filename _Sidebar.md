@@ -4,5 +4,6 @@
 + [Cajas y QR's](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Cajas-y-QR's)
 - Medios de Cobro
   + [Hyper Link](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Hyper-Links)
-  + [Cobrar con QR](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Cobrar-con-QR)
+  + [QR](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Cobrar-con-QR)
+  + [Point])(https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Point)
 
