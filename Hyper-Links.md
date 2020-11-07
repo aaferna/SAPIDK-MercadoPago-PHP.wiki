@@ -61,3 +61,40 @@ En el siguiente ejemplo verán como crear un Link de manera correcta, sencillo y
 	SAPIDK_MP\Action::Link($data, TOKEN);
 
 ```
+
+### Links con Vencimientos
+
+Con esta función, podremos darle una vida util a el Link. En el ejemplo de abajo esta estipulado que expire a los 30 Minutos, pero si modificamos la linea `expiration_date_to` en ves de poner "+ 30 minutes", modificar por la cantidad de tiempo que estipule necesario el vencimiento *en minutos*
+
+Nosotros podemos ejecutar esto agregando el siguiente Array 
+
+```
+	
+	'expires' => true,
+	'expiration_date_from' =>  date("Y-m-d\TH:i:s") . substr((string)microtime(), 1, 4).date('P'),
+	'expiration_date_to' => date("Y-m-d\TH:i:s", +strtotime("+30 minutes")) . substr((string)microtime(), 1, 4).date('P'),
+
+```
+
+### Mercado Envios
+
+Mediante Links podemos crear envios usando Mercado Envios. Nosotros enviamos los datos del "paquete" mediante API y el Cliente carga los datos de envio en la pasarela de pagos de Mercado Pago, este calcula el costo de envio y se cobra todo en un mismo pago.
+
+Al recibir el pago queda habilitado el Voucher de envió del Correo en el panel de Mercado Pago listo para pegar en  el paquete y enviarlo por correo.
+
+Nosotros podemos ejecutar esto agregando el siguiente Array
+
+```
+"shipments" => array(
+	"mode" => "me2",
+	"dimensions" => "10x10x10,1500",
+	"receiver_address" => array(
+		"zip_code" => "1655",
+		"street_name" => "12 de Mayo",
+		"street_number" => "2468",
+		"floor" => null,
+		"apartment" => null
+
+	)
+),
+```
