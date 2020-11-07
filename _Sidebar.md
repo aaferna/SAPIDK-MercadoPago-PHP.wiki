@@ -7,6 +7,7 @@
 + [Sucursales](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Sucursales)
 + [Usuarios](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Usuarios)
 + [Obtener Promociones](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Obtener-Promociones)
++ [Obtener Moneda Vigente](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Obtener-Moneda-Vigente)
 + Medios de Cobro
    + [Hyper Link](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Hyper-Links)
    + [QR](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Cobrar-con-QR)
