@@ -1,4 +1,10 @@
-Comento que estoy armando de a poco la información de ese SDK. Porfavor, les solicito paciencia. Si encuentras algo fuera de lugar o quieres ayudarme con algo crea un Issue con el tag Idea. 
+<p align="center">
+ <b>ATENCION ESTA WIKI ESTA EN CONSTRUCCION</b>
+</p>
+
+Estoy armando de a poco la información de ese SDK. Porfavor, les solicito paciencia. Si encuentras algo fuera de lugar o quieres ayudarme con algo crea un Issue con el tag Idea. 
+
+
 
 ## Obtenerlo
 
