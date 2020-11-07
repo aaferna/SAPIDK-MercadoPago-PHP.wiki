@@ -28,4 +28,6 @@ Muy similar a Hyper Link, con la diferencia de que elegiremos cuando se cobra, n
 
 ```
 
-# **EN CONSTRUCCION**
+<p align="center">
+ <b>EN CONSTRUCCION</b>
+</p>
