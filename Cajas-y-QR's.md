@@ -13,7 +13,7 @@ Al crear una caja, se creara un QR cual será vinculado, (o no, como mencione an
 	$data = array (
 
 		'name' => "NombredeQR/Caja", 
-		'fixed_amount' => false,  // si es true EL CLIENTE INGRESA EL MONTO, si es false el monto lo indicamos nosotros
+		'fixed_amount' => false,  // si es false EL CLIENTE INGRESA EL MONTO, si es true el monto lo indicamos nosotros
 		// 'store_id' => "idstore",  Identificador de la sucursal a la que pertenece el Punto de Venta, es omitible
 		'external_id' => mt_rand(3,20000), // Identificador único de la caja definido por el integrador, le recomendamos usar mt_rand(3,20000) 
 
