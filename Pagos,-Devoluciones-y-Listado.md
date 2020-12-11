@@ -19,7 +19,7 @@ Por medio de este, vamos a consultar un pago puntual. Teniendo el ID de la trans
 
 ```
 	
-	SAPIDK_MP\Action::PaymentRefound('12187150203', TOKEN);
+	SAPIDK_MP\Action::PaymentView('12187150203', TOKEN);
 
 ```
 
