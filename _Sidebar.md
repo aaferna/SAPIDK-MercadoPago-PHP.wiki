@@ -6,7 +6,6 @@
 + [Pagos, Devoluciones y Listado](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Pagos,-Devoluciones-y-Listado)
 + [Sucursales](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Sucursales)
 + [Usuarios](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Usuarios)
-+ [Obtener Promociones](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Obtener-Promociones)
 + [Obtener Moneda Vigente](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Obtener-Moneda-Vigente)
 + [Obtener Categorías Vigente](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Obtener-Categor%C3%ADas-Vigentes)
 + [Tipo de Documentos Personal](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Tipos-de-Documentos-Personal)
