@@ -1,6 +1,5 @@
 ## Índice
-+ [¿Cómo Empiezo?](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Como-Empiezo)
-+ [¿Cómo lo hago funcionar?](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Como-lo-hago-funcionar)
++ [¿Cómo Obtener SAPIDK MP?](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Como-obtener-SAPIDK-Mercado-Pago)
 + [Cajas y QR's](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Cajas-y-QR's)
 + [IPN](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/IPN)
 + [Pagos, Devoluciones y Listado](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Pagos,-Devoluciones-y-Listado)
