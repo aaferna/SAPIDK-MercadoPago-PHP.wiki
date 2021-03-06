@@ -6,7 +6,7 @@ Este se puede ejecutar de la siguiente manera
 
 ```
     
-    SAPIDK_MP\Action::UserView(2643454950, TOKEN);
+    $MP->UserView(2643454950, TOKEN);
 
 ```
 
