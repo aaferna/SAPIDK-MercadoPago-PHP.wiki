@@ -3,7 +3,7 @@ En esta oportunidad recibimos el numero de la venta por __*$_REQUEST*__
 
 ```
 
-    SAPIDK_MP\Action::IPN("12022283021", TOKEN); 
+    $MP->IPN("12022283021", TOKEN); 
 
 ```
 
