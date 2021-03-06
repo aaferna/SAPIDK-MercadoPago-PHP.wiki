@@ -2,7 +2,7 @@ Cajas, hace referencia a la unificación de cobros por lo que literalmente resul
 
 ### Crear una nueva Caja / QR
 
-Al Crear una nueva Caja, se le tiene que indicar una Tienda de referencia a la que va a estar vinculado. Por ahora es algo omitible, pero lo correcto es asignárselo de entrada. Para esto, pueden ver la sección de [Tiendas en la Wiki](https://github.com/cheprogramadora/SAPIDK-MercadoPago-PHP/wiki/Tiendas) para más información. 
+Al Crear una nueva Caja, se le tiene que indicar una Tienda de referencia a la que va a estar vinculado. Por ahora es algo omitible, pero lo correcto es asignárselo de entrada. Para esto, pueden ver la sección de [Sucursales en la Wiki](https://github.com/gusgeek/SAPIDK-MercadoPago-PHP/wiki/Sucursales) para más información. 
 
 Para que esto este organizado, recomiendo que los QRs se edifiquen como "Caja X" donde X puede ser el Nombre que le quieran indicar o un número, ya que MP lo idéntica así y no como accesorios como lo es con Points. 
 
@@ -20,7 +20,7 @@ Al crear una caja, se creara un QR cual será vinculado, (o no, como mencione an
 	);
 
 
-	SAPIDK_MP\Action::NewBox($data, TOKEN);
+	$MP->NewBox($data, TOKEN);
 
 ```
 Mas tarde, si uno se fija en el panel de Locales o Negocios les mostrara que las Cajas creadas quedaran pendientes para vincular a alguna sucursal, si es que no se especifico `store_id`
@@ -34,6 +34,6 @@ Obtenemos todos los QR's (Cajas, por sucursal o global) asociados a nuestra cuen
 
 ```
 	
-	SAPIDK_MP\Action::GetBox(TOKEN);
+	$MP->GetBox(TOKEN);
 
 ```
