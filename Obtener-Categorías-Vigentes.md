@@ -1,16 +1,15 @@
-Mediante esta función, podremos obtener las categorias vigentes que Mercado Pago permite.
+Mediante esta funcion, podremos obtener las monedas vigentes que Mercado Pago permite.
 
 Usando la siguiente clase
 
 ````
 
-    SAPIDK_MP\Action::Categories();
+    $MP->Currencies();
 
 
 ````
 
 Obtendremos el siguiente resultado
-
 
 ````
 
@@ -18,22 +17,28 @@ Obtendremos el siguiente resultado
     (
         [0] => Array
             (
-                [id] => art
-                [description] => Collectibles & Art
+                [id] => ARS
+                [symbol] => $
+                [description] => Peso argentino
+                [decimal_places] => 2
             )
 
         [1] => Array
             (
-                [id] => baby
-                [description] => Toys for Baby, Stroller, Stroller Accessories, Car Safety Seats
+                [id] => BOB
+                [symbol] => Bs
+                [description] => Boliviano
+                [decimal_places] => 2
             )
 
         [2] => Array
             (
-                [id] => coupons
-                [description] => Coupons
+                [id] => BRL
+                [symbol] => R$
+                [description] => Real
+                [decimal_places] => 2
             )
     )
-        
+    
 
 ````
