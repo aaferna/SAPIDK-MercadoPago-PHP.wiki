@@ -9,7 +9,7 @@ Podemos obtenemos los Points sincronizados con nuestra cuenta de la siguiente ma
 
 ```
 
-	SAPIDK_MP\Action::PointList(TOKEN);
+    $MP->PointList(TOKEN);
 
 ```
 ### Activando un Point
@@ -18,18 +18,18 @@ Los dispositivos se activan mediante la función POST, lo primero es tener recon
 
 ```
 
-	$data = array (
+    $data = array (
 
-		'device_name' => 'tabletSuarez', // Nombre del Dispositivo
-		'amount' => 123, // Valor a Cobrar
-		'description' => 'Pago Presencial', // Descripcion
-		'external_reference' => '1235', // REFERENCIA PARA IDENFICAR LA VENTA CUANDO IPN
-		'cc_type' => 'debit_card' // tipo de tarjeta, puede ser tambien credit_card
+        'device_name' => 'tabletSuarez', // Nombre del Dispositivo
+        'amount' => 123, // Valor a Cobrar
+        'description' => 'Pago Presencial', // Descripcion
+        'external_reference' => '1235', // REFERENCIA PARA IDENFICAR LA VENTA CUANDO IPN
+        'cc_type' => 'debit_card' // tipo de tarjeta, puede ser tambien credit_card
 
 
-	);
+    );
 
-	SAPIDK_MP\Action::PointActive($data, TOKEN);
+    $MP->PointActive($data, TOKEN);
 
 ```
 ### Desactivar pago en Point
@@ -38,6 +38,6 @@ Si no realizamos la desactivación de un cobro, en un dispositivo POINT luego de
 
 ```
  
- 	SAPIDK_MP\Action::PointDelete("Tablet", TOKEN);
+    $MP->PointDelete("Tablet", TOKEN);
 
 ```
