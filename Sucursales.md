@@ -7,7 +7,7 @@ Para poder ver las Tiendas que tenemos creadas en nuestra cuenta, tendremos que 
 
 ```
 	
-	SAPIDK_MP\Action::StoreList(264358950, 30, 0, TOKEN);
+	$MP->StoreList(264358950, 30, 0, TOKEN);
 
 ```
 
@@ -51,7 +51,7 @@ Mediante SAPIDK podremos obtener la información de una tienda realizando la bú
 
 ```
  
-	SAPIDK_MP\Action::StoreID(300390325, TOKEN);
+	$MP->StoreID(300390325, TOKEN);
 
 ```
 
@@ -127,7 +127,7 @@ Tengamos en cuenta que los días deben ser agregados según se nombre en ingles,
 
 
 
-	SAPIDK_MP\Action::StoreNew($data, 264353950, TOKEN);
+	$MP->StoreNew($data, 264353950, TOKEN);
 
 ```
 
@@ -138,7 +138,7 @@ Podremos eliminarla ejecutando el siguiente linea, ingreansando primero la ID de
 
 ```
 
-	SAPIDK_MP\Action::StoreDelete(347022723, 2643424950, TOKEN);
+	$MP->StoreDelete(347022723, 2643424950, TOKEN);
 
 ``` 
 
