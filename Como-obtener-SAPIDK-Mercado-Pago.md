@@ -1,10 +1,4 @@
 
-<p align="center">
-<br>
-  <strong>Como obtener SAPIDK Mercado Pago</strong>
-</p>
-
-
 ## Desde Releases
 Como indicamos anteriormente, SAPI-DK MP está escrito en PHP, por lo cual necesitamos un documento en tal formato. 
 Luego de descargar SAPIDK MP de las Releases, podrá invocar el mismo de la siguiente forma
@@ -13,6 +7,8 @@ Luego de descargar SAPIDK MP de las Releases, podrá invocar el mismo de la sigu
 <?php
 
   include('./library/core.php');
+
+$MP = new SAPIDK_MP\Action(); 
 
 ?>
 ```
