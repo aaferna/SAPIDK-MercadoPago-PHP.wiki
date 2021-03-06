@@ -7,8 +7,7 @@ Luego de descargar SAPIDK MP de las Releases, podrá invocar el mismo de la sigu
 <?php
 
   include('./library/core.php');
-
-$MP = new SAPIDK_MP\Action(); 
+  $MP = new SAPIDK_MP\Action(); 
 
 ?>
 ```
