@@ -19,7 +19,7 @@ Por medio de este, vamos a consultar un pago puntual. Teniendo el ID de la trans
 
 ```
 	
-	SAPIDK_MP\Action::PaymentView('12187150203', TOKEN);
+	$MP->PaymentView('12187150203', TOKEN);
 
 ```
 
@@ -28,7 +28,7 @@ Utilizando la función search de SAPIDK podremos listar todos los movimientos qu
 
 ```
  
- 	SAPIDK_MP\Action::PaymentList(30, 0, TOKEN);
+ 	$MP->PaymentList(30, 0, TOKEN);
 
 ```
 
@@ -42,7 +42,7 @@ Esta se ejecuta de la siguiente Forma
 
 ```
  
-     SAPIDK_MP\Action::PaymentRefound('12187150203', TOKEN);
+     $MP->PaymentRefound('12187150203', TOKEN);
 
 ```
 
