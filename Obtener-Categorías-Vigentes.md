@@ -1,44 +1,32 @@
-Mediante esta funcion, podremos obtener las monedas vigentes que Mercado Pago permite.
+Mediante esta función, podremos obtener las categorias vigentes que Mercado Pago permite.
 
 Usando la siguiente clase
 
-````
 
-    $MP->Currencies();
+    $MP->Categories();
 
-
-````
 
 Obtendremos el siguiente resultado
 
-````
-
+```
     Array
     (
         [0] => Array
             (
-                [id] => ARS
-                [symbol] => $
-                [description] => Peso argentino
-                [decimal_places] => 2
+                [id] => art
+                [description] => Collectibles & Art
             )
 
         [1] => Array
             (
-                [id] => BOB
-                [symbol] => Bs
-                [description] => Boliviano
-                [decimal_places] => 2
+                [id] => baby
+                [description] => Toys for Baby, Stroller, Stroller Accessories, Car Safety Seats
             )
 
         [2] => Array
             (
-                [id] => BRL
-                [symbol] => R$
-                [description] => Real
-                [decimal_places] => 2
+                [id] => coupons
+                [description] => Coupons
             )
     )
-    
-
-````
+```
