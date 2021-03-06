@@ -4,7 +4,7 @@ Usando la siguiente clase
 
 ````
 
-    SAPIDK_MP\Action::Currencies();
+    $MP->Currencies();
 
 
 ````
